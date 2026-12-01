@@ -1,9 +1,14 @@
 {
-  "skills_version": "2026.12.01-f6eb0db",
+  "skills_version": "2026.12.01-10ad83f",
   "cli_version": "0.6.5",
-  "source_commit": "f6eb0dbe7cd2494584a3854c51921f23a5447422",
-  "content_hash": "5d52d668c08c8b8d14879af2f0b4b33fc712fc07bc0b7753295a642dc87a56d5",
+  "source_commit": "10ad83f7b5c1153ae80f4fe5113b2592ddb7cb72",
+  "content_hash": "9352a96064d345896c9dc216ce01a2578958a95d6790b61139df003282385d89",
   "history": [
+    {
+      "version": "2026.12.01-10ad83f",
+      "date": "2026-12-01",
+      "changes": "Stop refusing people for run spend, change rounds, daily setup spend and MCP call rates"
+    },
     {
       "version": "2026.12.01-f6eb0db",
       "date": "2026-12-01",
