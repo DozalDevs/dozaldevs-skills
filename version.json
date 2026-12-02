@@ -1,9 +1,14 @@
 {
-  "skills_version": "2026.12.01-10ad83f",
+  "skills_version": "2026.12.02-7d2d832",
   "cli_version": "0.6.5",
-  "source_commit": "10ad83f7b5c1153ae80f4fe5113b2592ddb7cb72",
-  "content_hash": "9352a96064d345896c9dc216ce01a2578958a95d6790b61139df003282385d89",
+  "source_commit": "7d2d832f18b6a9bf3cb381c257a9c6a311c399f3",
+  "content_hash": "8e4b4cc1de1b5e51fdf0ce079870bb815065eb8960a507f3b0d1b0b8cbb30173",
   "history": [
+    {
+      "version": "2026.12.02-7d2d832",
+      "date": "2026-12-02",
+      "changes": "A Discord tag starts the Dozal and its answer comes back in the thread"
+    },
     {
       "version": "2026.12.01-10ad83f",
       "date": "2026-12-01",
