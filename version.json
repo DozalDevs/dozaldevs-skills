@@ -1,9 +1,14 @@
 {
-  "skills_version": "2026.12.02-7d2d832",
+  "skills_version": "2026.12.02-7fb0cdb",
   "cli_version": "0.6.5",
-  "source_commit": "7d2d832f18b6a9bf3cb381c257a9c6a311c399f3",
-  "content_hash": "8e4b4cc1de1b5e51fdf0ce079870bb815065eb8960a507f3b0d1b0b8cbb30173",
+  "source_commit": "7fb0cdb8ff0e4fa71a76d36b9dd998c374f76fca",
+  "content_hash": "b803520409a88b70a8ea450923e640d5c54e2097aa329238f92ac76bd8b08bb8",
   "history": [
+    {
+      "version": "2026.12.02-7fb0cdb",
+      "date": "2026-12-02",
+      "changes": "Skills updated."
+    },
     {
       "version": "2026.12.02-7d2d832",
       "date": "2026-12-02",
