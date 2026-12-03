@@ -1,9 +1,14 @@
 {
-  "skills_version": "2026.12.02-7fb0cdb",
+  "skills_version": "2026.12.03-e03cf03",
   "cli_version": "0.6.5",
-  "source_commit": "7fb0cdb8ff0e4fa71a76d36b9dd998c374f76fca",
-  "content_hash": "b803520409a88b70a8ea450923e640d5c54e2097aa329238f92ac76bd8b08bb8",
+  "source_commit": "e03cf039e209fe80479bf5aac2c4160d3fa875f1",
+  "content_hash": "872eac5111a911cbab94c786690b09770a1036eab38913a6960af284df608d0d",
   "history": [
+    {
+      "version": "2026.12.03-e03cf03",
+      "date": "2026-12-03",
+      "changes": "End an Advanced chat box after it sits unused, not at a fixed 8 hours"
+    },
     {
       "version": "2026.12.02-7fb0cdb",
       "date": "2026-12-02",
