@@ -422,6 +422,10 @@ To look, click or type on a website the organization saved a sign-in for, `open-
 
 When the organization connected 1Password, `get-saved-login` (`--data website=shop.example.com`) hands back one website's username, password and current one-time code. It needs a person's own admin or owner key, matches the website's address exactly (never lists the vault), and tells every owner who read which website. Use it to sign in for the person; never store or print the password.
 
+## Saving a website sign-in from a login in 1Password
+
+To save a first sign-in for a website without a person at a browser, `sign-in-with-saved-login` (`POST /admin/tenants/:tenantId/browser-sessions/sign-in-with-saved-login`, `{"site_key": "...", "start_url": "https://...", "username": "..."}`) signs in on that website's sign-in page with the 1Password login for that username and saves the result like a person's sign-in. It needs an owner key, answers `202` and signs in in the background. Read the outcome with `GET /admin/tenants/:tenantId/browser-sessions`: the website ends `signed_in`, or `failed` with code `SAVED_LOGIN_NOT_SIGNED_IN`. Later renewals use the same username. If the website asks for a code from a phone, the person signs in instead.
+
 ## Charts, diagrams and documents as pictures and files
 
 To turn a chart, a diagram or a document into something you can send anywhere, call `make-card-file` (`make_card_file` over MCP) with the card's `type` (`chart`, `mermaid` for a diagram, or `document`) and its `source`, the same text that goes inside a chat card's fence: chart JSON, Mermaid text, or Markdown that starts with a `# ` title. A chart or diagram becomes a picture (`png`); a document becomes a PDF (`pdf`, the default) or a Word file (`docx`). A document may hold its own charts and diagrams: fence the document with four backticks and each chart with three. The answer is `{ url, file_name, content_type, format, expires_at? }`: a picture's link does not expire, a document's link works for a week. `language` (such as `es`) sets the language of a document's date line.

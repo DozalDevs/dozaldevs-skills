@@ -1,9 +1,14 @@
 {
-  "skills_version": "2026.12.03-02491d4",
+  "skills_version": "2026.12.03-043b893",
   "cli_version": "0.6.5",
-  "source_commit": "02491d478a42af2a291f6599c0e06fc3aafe4673",
-  "content_hash": "89ef7fdf3ae4988abff4db2cbdaa8a2efc78cf02f445c0723f7cff3d7d243cd4",
+  "source_commit": "043b893cce00818df533a140bb4c2eafb91609fd",
+  "content_hash": "b3ddf4404da92d0ed1863351ec00de8b79cd1c7d37a610b70ca07888848674c6",
   "history": [
+    {
+      "version": "2026.12.03-043b893",
+      "date": "2026-12-03",
+      "changes": "Owners can save a first website sign-in from a 1Password login"
+    },
     {
       "version": "2026.12.03-02491d4",
       "date": "2026-12-03",
