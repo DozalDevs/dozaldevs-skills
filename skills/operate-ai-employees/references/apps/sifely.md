@@ -29,7 +29,7 @@ Written for Dozals, so an action is named by its slug in lowercase with dashes (
 ### Reading
 
 - `list-locks` lists every lock on the account. `list-passcodes --lock-id` lists a lock's passcodes. `list-access-records --lock-id` shows keypad and unlock events; dates are epoch milliseconds, and it defaults to the last 7 days.
-- `list-gateways` shows each hub and whether it's online (`isOnline` 0 is offline). `--offline-only` shows only the offline ones. `list-lock-hubs --lock-ids` shows which hubs each lock is paired to; a lock can have more than one, and you can ask about 1 to 20 locks at a time.
+- `list-gateways` shows each hub and whether it's online (`isOnline` 0 is offline). `--offline-only` shows only the offline ones. `list-lock-hubs --lock-ids` shows which hubs each lock is paired to; a lock can have more than one, and you can ask about any number of locks in one call.
 - `get-lock-state --lock-id` says whether one door is locked (`locked`, `unlocked` or `unknown`), with its battery, auto-lock seconds and passage mode. A lock with no hub cannot be asked, so its open state is `unknown` with a note.
 - `diagnose-locks` checks locks for one named passcode and changes nothing. Give it `--lock-ids`, `--passcode-name`, and ideally `--expected-code`; the output says only whether the saved code matches. If a hub's status can't be read, the output says why. `keypad_facts` has one line per lock stating its keypad attempts in the `--hours` window (times in UTC and how many worked or failed, or that there were none): facts only, the Dozal draws the meaning.
 

@@ -1,9 +1,14 @@
 {
-  "skills_version": "2026.12.03-cdea117",
+  "skills_version": "2026.12.03-0e62987",
   "cli_version": "0.6.5",
-  "source_commit": "cdea117cb11cfaba030d6ce7f5b55ccd780bdaf1",
-  "content_hash": "ed0265f6b710d0e7fa557c2eb9b40decb879aa2bc3f5a09b5039977075924797",
+  "source_commit": "0e6298793ca64eb300aa27a72ae3a2cafbdcd5b3",
+  "content_hash": "a83a9360e823e7b05399b73534738441adf2fd34ddea60ade4159e4fcb6461da",
   "history": [
+    {
+      "version": "2026.12.03-0e62987",
+      "date": "2026-12-03",
+      "changes": "Stop cutting or refusing long text and big lists people and their AI send"
+    },
     {
       "version": "2026.12.03-cdea117",
       "date": "2026-12-03",
