@@ -2,7 +2,7 @@
 name: manage-ai-employees
 description: "Use when a human wants to see, list, pause, reactivate, rename or inspect their existing AI employees (config, status active/paused/draft), or manage connected apps, schedules, handoffs, members and invitations, usage and bills, e.g. what employees do I have, pause the recap bot, how did last Friday go. Not for running one now (run-ai-employee), a task's output, approval or logs (monitor-and-review-ai-employee-work), or creating one (hire-ai-employee). Load operate-ai-employees first."
 metadata:
-  version: "2026.12.04-5eea71e"
+  version: "2026.12.04-57d382c"
 ---
 
 # Manage AI Employees
@@ -11,7 +11,7 @@ This lists and manages the human's existing AI employees and the account around 
 
 > Prerequisite: load `operate-ai-employees` first. It sets up the `dozaldevs` CLI and the key, and explains levels, paging and errors.
 
-The CLI fills in the organization. For a command's arguments and body, run `dozaldevs <command> --help`. Error codes and concepts: `../operate-ai-employees/references/customer-api.md`. This file is only the behavior you can't read off the spec. Answers are short; `--detailed` gives every field (a Dozal's `execution_steps`, for one). `--detailed` needs dozaldevs 0.5.0 or newer (an older CLI reads the flag as needing a value).
+The CLI fills in the organization. For a command's arguments and body, run `dozaldevs <command> --help`. Error codes and concepts: `../operate-ai-employees/references/customer-api.md`. Answers are short; `--detailed` gives every field (a Dozal's `execution_steps`, for one). `--detailed` needs dozaldevs 0.5.0 or newer (an older CLI reads the flag as needing a value).
 
 ## List employees
 
@@ -77,7 +77,7 @@ dozaldevs start-slack-install
 dozaldevs start-github-install
 ```
 
-GitHub's "link an installation that already exists" is a person's job (`403 PERSON_ONLY`). Confirm before disconnecting anything: employees that use it stop working. Failed sign-in's page: `references/sign-in-evidence.md`.
+GitHub's "link an installation that already exists" is a person's job (`403 PERSON_ONLY`). Confirm before disconnecting anything: employees that use it stop working. Failed sign-in's page: `references/sign-in-evidence.md`. Docs: `references/documents.md`.
 
 ## Schedules
 

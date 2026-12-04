@@ -1,9 +1,14 @@
 {
-  "skills_version": "2026.12.04-5eea71e",
+  "skills_version": "2026.12.04-57d382c",
   "cli_version": "0.6.5",
-  "source_commit": "5eea71e3254a3f5f6b65cd88ba3e855b81d7d5c7",
-  "content_hash": "f5453cd8091b2c61762dadf530109cb48c23fd47c2029bd40b6597a7e10a93a2",
+  "source_commit": "57d382c92b661df7aacd5e23199366594e1784b0",
+  "content_hash": "24810bb08dd2429080a77a85842482c2a9af1c048d0b6e440675059a3ab11503",
   "history": [
+    {
+      "version": "2026.12.04-57d382c",
+      "date": "2026-12-04",
+      "changes": "Documents space: storage, one service and the public routes"
+    },
     {
       "version": "2026.12.04-5eea71e",
       "date": "2026-12-04",
