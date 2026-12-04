@@ -1,9 +1,14 @@
 {
-  "skills_version": "2026.12.04-8ad421b",
+  "skills_version": "2026.12.04-79822f9",
   "cli_version": "0.6.5",
-  "source_commit": "8ad421bbf4ca9ef20d3dafe3ca896efe38832404",
-  "content_hash": "92512ada43b480ba5a94f1bd5908841b493ea2dd29bfe48eca65cc080c5e7e11",
+  "source_commit": "79822f9783388680fa266018f42905e03178cf23",
+  "content_hash": "05abf46f31b16b17fdf73fbf8657bb248f08c195d3bb95f3f9c7d9720613676d",
   "history": [
+    {
+      "version": "2026.12.04-79822f9",
+      "date": "2026-12-04",
+      "changes": "fix: stop running saved tools before the model on ordinary runs"
+    },
     {
       "version": "2026.12.04-8ad421b",
       "date": "2026-12-04",
