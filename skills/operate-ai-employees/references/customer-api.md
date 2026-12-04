@@ -422,6 +422,8 @@ To look, click or type on a website the organization saved a sign-in for, `open-
 
 When the organization connected 1Password, `get-saved-login` (`--data website=shop.example.com`) hands back one website's username, password and current one-time code. It needs a person's own admin or owner key, matches the website's address exactly (never lists the vault), and tells every owner who read which website. Use it to sign in for the person; never store or print the password.
 
+For an item with no website (a payment card, a secure note, an API key), `get-saved-item-field` (`--data item="Company Card" --data field=number`) finds the item by its name, part of its name or a website and hands back only the one field asked for. It needs the same kind of key and tells every owner which item was read. When several items match it answers `409` with their names in `matching_items` (and the number left out in `more_matching`); ask again with one exact name. Never print the value.
+
 ## Saving a website sign-in from a login in 1Password
 
 To save a first sign-in for a website without a person at a browser, `sign-in-with-saved-login` (`POST /admin/tenants/:tenantId/browser-sessions/sign-in-with-saved-login`, `{"site_key": "...", "start_url": "https://...", "username": "..."}`) signs in on that website's sign-in page with the 1Password login for that username and saves the result like a person's sign-in. It needs an owner key, answers `202` and signs in in the background. Read the outcome with `GET /admin/tenants/:tenantId/browser-sessions`: the website ends `signed_in`, or `failed` with code `SAVED_LOGIN_NOT_SIGNED_IN`. Later renewals use the same username. If the website asks for a code from a phone, the person signs in instead.

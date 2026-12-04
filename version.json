@@ -1,9 +1,14 @@
 {
-  "skills_version": "2026.12.03-0e62987",
+  "skills_version": "2026.12.04-5eea71e",
   "cli_version": "0.6.5",
-  "source_commit": "0e6298793ca64eb300aa27a72ae3a2cafbdcd5b3",
-  "content_hash": "a83a9360e823e7b05399b73534738441adf2fd34ddea60ade4159e4fcb6461da",
+  "source_commit": "5eea71e3254a3f5f6b65cd88ba3e855b81d7d5c7",
+  "content_hash": "f5453cd8091b2c61762dadf530109cb48c23fd47c2029bd40b6597a7e10a93a2",
   "history": [
+    {
+      "version": "2026.12.04-5eea71e",
+      "date": "2026-12-04",
+      "changes": "Read one field of any 1Password item by name"
+    },
     {
       "version": "2026.12.03-0e62987",
       "date": "2026-12-03",

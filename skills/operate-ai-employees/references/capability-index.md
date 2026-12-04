@@ -15,6 +15,7 @@ A command a job does not list yet is still callable: `dozaldevs help` lists them
 | Read or change something in a connected app without a Dozal | `operate-ai-employees` | SKILL.md, "7. Routing: pick the right job skill" | `run-app-action` |
 | Read what a photo, PDF, spreadsheet or text file says | `operate-ai-employees` | references/customer-api.md, "Reading a photo or a file" | `get-sent-photo-picture` `get-voice-message` `hand-over-file` `read-file` `view-sent-file` |
 | Get a website's saved login from the organization's connected 1Password | `operate-ai-employees` | references/customer-api.md, "Signing in with a login saved in 1Password" | `get-saved-login` |
+| Get one field of a saved item (card, note, key) from the organization's connected 1Password | `operate-ai-employees` | references/customer-api.md, "Signing in with a login saved in 1Password" | `get-saved-item-field` |
 | Make a picture (a flyer, a post, an illustration) without a Dozal | `operate-ai-employees` | SKILL.md, "3. How to call" | `make-picture` |
 | Send DozalDevs feedback about a failed call, with the person's yes | `operate-ai-employees` | references/2026-10-31-2230-feedback.md, "When something goes wrong: send feedback" | `check-feedback-for-dozal` `confirm-feedback-item` `get-feedback-item` `preview-feedback-item` |
 | Tell a person which real dashboard page and button to use | `operate-ai-employees` | references/customer-api.md, "Telling a person where to click" | `check-dashboard-steps` `get-dashboard-map` |
