@@ -1,9 +1,14 @@
 {
-  "skills_version": "2026.12.05-e337587",
+  "skills_version": "2026.12.05-e01ecc7",
   "cli_version": "0.6.5",
-  "source_commit": "e33758776f9412e12b93fabd5cb818ff777449e5",
-  "content_hash": "ad51ce543a229d39696d2409bca822f25b6f8e81ac5e42e24846cd3a9afa7d61",
+  "source_commit": "e01ecc7ee4bb4685939f47008ca3658cf1ec0819",
+  "content_hash": "3774be60fea48ff1774c2c44d1fc19e7cd34a80925c17d70c3c7f9afbc560f19",
   "history": [
+    {
+      "version": "2026.12.05-e01ecc7",
+      "date": "2026-12-05",
+      "changes": "Stop refusing big sites, files and fetched pages"
+    },
     {
       "version": "2026.12.05-e337587",
       "date": "2026-12-05",
