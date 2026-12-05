@@ -1,9 +1,14 @@
 {
-  "skills_version": "2026.12.05-b95c5ba",
+  "skills_version": "2026.12.05-e96a66f",
   "cli_version": "0.6.5",
-  "source_commit": "b95c5bac57cd750b89c5548504ed61bcf1afa203",
-  "content_hash": "a6523e72de1c5f3f99fcbbfd8e4162399fea231508b0f0f28f1cd8843d168502",
+  "source_commit": "e96a66fc90541c6c05bf6f96ae5951af2ae849df",
+  "content_hash": "12bcde2723ce8d2f4f85e1129eb22c362001786cc26f4808cf51785ad62c237d",
   "history": [
+    {
+      "version": "2026.12.05-e96a66f",
+      "date": "2026-12-05",
+      "changes": "Saved item read: card expiry as MM/YYYY and the item's field labels on a miss"
+    },
     {
       "version": "2026.12.05-b95c5ba",
       "date": "2026-12-05",

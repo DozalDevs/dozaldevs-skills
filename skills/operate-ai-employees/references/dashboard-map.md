@@ -333,8 +333,8 @@ The menu (left side on a computer, the bottom bar's More on a phone): **Activity
 
 - Address: `/dashboard/sites/:id/edit`
 - Opened from: **/dashboard/sites/:id** (`/dashboard/sites/:id`), by choosing an item there
-- Words on it (English): "Computer", "Dark look", "Done", "Fit", "More", "More: zoom, dark look", "Next", "Phone", "Point", "Point at anything", "Redo", "See it as", "See it on every screen", "Size on your screen", "Skip", "Start editing", "Tablet", "Tap the part you want to change", "Undo", "Undo any change", "Your website, as you change it", "Zoom and more", "{{step}} of {{total}}"
-- Words on it (Spanish): "Ajustar", "Aspecto oscuro", "Computadora", "Deshacer", "Deshaz cualquier cambio", "Empezar a editar", "Listo", "Más", "Más: zoom, aspecto oscuro", "Míralo en cada pantalla", "Omitir", "Rehacer", "Señala lo que sea", "Señalar", "Siguiente", "Tableta", "Tamaño en tu pantalla", "Teléfono", "Toca la parte que quieres cambiar", "Tu sitio web, mientras lo cambias", "Verlo como", "Zoom y más", "{{step}} de {{total}}"
+- Words on it (English): "Computer", "Dark look", "Done", "Fit", "Help is tucked here", "More", "More: zoom, dark look", "Phone", "Point", "Point at anything", "Redo", "See it as", "See it on every screen", "Size on your screen", "Start editing", "Tablet", "Tap the part you want to change", "Undo", "Undo any change", "Your website, as you change it", "Zoom and more"
+- Words on it (Spanish): "Ajustar", "Aspecto oscuro", "Computadora", "Deshacer", "Deshaz cualquier cambio", "Empezar a editar", "La ayuda está guardada aquí", "Listo", "Más", "Más: zoom, aspecto oscuro", "Míralo en cada pantalla", "Rehacer", "Señala lo que sea", "Señalar", "Tableta", "Tamaño en tu pantalla", "Teléfono", "Toca la parte que quieres cambiar", "Tu sitio web, mientras lo cambias", "Verlo como", "Zoom y más"
 
 ### /dashboard/apps/:id
 
