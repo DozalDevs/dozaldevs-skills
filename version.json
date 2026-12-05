@@ -1,9 +1,14 @@
 {
-  "skills_version": "2026.12.05-873613d",
+  "skills_version": "2026.12.05-b95c5ba",
   "cli_version": "0.6.5",
-  "source_commit": "873613df26ae1eb59118a2047d6d959e5df9a8cf",
-  "content_hash": "8719242b93c5e2974acab7e3c1fc8ea04c67d97ceff0de073db4d5b5eceec67d",
+  "source_commit": "b95c5bac57cd750b89c5548504ed61bcf1afa203",
+  "content_hash": "a6523e72de1c5f3f99fcbbfd8e4162399fea231508b0f0f28f1cd8843d168502",
   "history": [
+    {
+      "version": "2026.12.05-b95c5ba",
+      "date": "2026-12-05",
+      "changes": "Record each run browser's session to a private video customers can watch"
+    },
     {
       "version": "2026.12.05-873613d",
       "date": "2026-12-05",
