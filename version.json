@@ -1,9 +1,14 @@
 {
-  "skills_version": "2026.12.05-9a7dfdf",
+  "skills_version": "2026.12.05-e337587",
   "cli_version": "0.6.5",
-  "source_commit": "9a7dfdff552dc4ae6ab6ca9a1b520fd47758510a",
-  "content_hash": "cb98dfce7d3bfc5216863b74f2d3d1b71dc788e968c8bb3e95aa121c85d2285c",
+  "source_commit": "e33758776f9412e12b93fabd5cb818ff777449e5",
+  "content_hash": "ad51ce543a229d39696d2409bca822f25b6f8e81ac5e42e24846cd3a9afa7d61",
   "history": [
+    {
+      "version": "2026.12.05-e337587",
+      "date": "2026-12-05",
+      "changes": "Save a second, named account when signing in from a saved login"
+    },
     {
       "version": "2026.12.05-9a7dfdf",
       "date": "2026-12-05",
