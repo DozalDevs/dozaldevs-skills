@@ -4,7 +4,7 @@
 
 ## Organization access for a Dozal
 
-`set-dozal-org-access` turns on or off whether the runs a person starts of one Dozal may call the organization's own API. It needs **Owner**, and it isn't an assistant tool: an Admin key, a run key or a box key gets `403`.
+`set-dozal-org-access` turns on or off whether one Dozal's runs may call the organization's own API: the runs a person starts, and the unattended ones (schedules, handoffs, API-key triggers), which act as the Dozal's sponsor (below). It needs **Owner**, and it isn't an assistant tool: an Admin key, a run key or a box key gets `403`.
 
 ```sh
 dozaldevs set-dozal-org-access "$DOZAL" --data enabled:=true
@@ -12,7 +12,7 @@ dozaldevs set-dozal-org-access "$DOZAL" --data enabled:=true
 
 It answers `{ id, org_access_enabled }`, or `404 NOT_FOUND` for an unknown id. Off is the default.
 
-What a flagged Dozal gets: when a person starts a run (Run now) and is still a member, the run gets a key in `DOZALDEVS_API_KEY` at that person's current role, capped at Admin and never Owner. It lasts about 65 minutes and nothing revokes it early. A run no person started (a schedule, a handoff, `run-dozal` from an API key) gets no key. Its `api/` tools then fail with a message saying a person must start it with Run now from a Dozal that has organization access turned on. That message is the answer, not a bug to retry.
+What a flagged Dozal gets: when a person starts a run (Run now) and is still a member, the run gets a key in `DOZALDEVS_API_KEY` at that person's current role, capped at Admin and never Owner. It lasts about 65 minutes and nothing revokes it early. A run no person started (a schedule, a handoff, `run-dozal` from an API key) acts as the Dozal's sponsor: the owner who turned organization access on, while still an owner, gets the same kind of key at their role capped at Admin. If that sponsor is gone or no longer an owner, the run gets no key and its `api/` tools fail with a message saying an owner must turn organization access on again. That message is the answer, not a bug to retry.
 
 ## Agent boxes
 

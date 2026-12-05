@@ -1,9 +1,14 @@
 {
-  "skills_version": "2026.12.05-75d76ec",
+  "skills_version": "2026.12.05-68c348a",
   "cli_version": "0.6.5",
-  "source_commit": "75d76ecd69f8a18235e58f9e31cc979fef99aad2",
-  "content_hash": "937d83cb0f6da8ea51d67c5ce4d778b4c50e23e3a6be9ed8ff56e503ed819e75",
+  "source_commit": "68c348a298ded4f2008f3d0b5a7ca3daa88dad75",
+  "content_hash": "2cffaf583f7af2525eccba1fa2cdf98d5c5692ced5df7c38d4d14cfdc75822ed",
   "history": [
+    {
+      "version": "2026.12.05-68c348a",
+      "date": "2026-12-05",
+      "changes": "Scheduled Dozals with org access act as the owner who turned it on; Let any Dozal run lint, typecheck or tests on a machine sized for the check"
+    },
     {
       "version": "2026.12.05-75d76ec",
       "date": "2026-12-05",
