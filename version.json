@@ -1,9 +1,14 @@
 {
-  "skills_version": "2026.12.05-e96a66f",
+  "skills_version": "2026.12.05-c52758c",
   "cli_version": "0.6.5",
-  "source_commit": "e96a66fc90541c6c05bf6f96ae5951af2ae849df",
-  "content_hash": "12bcde2723ce8d2f4f85e1129eb22c362001786cc26f4808cf51785ad62c237d",
+  "source_commit": "c52758cc742ed4e140b8e5e8496207659415e7df",
+  "content_hash": "193fce2236627e47f4ff50e302d74f10f33cead73e39a2c938e29f7fcc4c0d26",
   "history": [
+    {
+      "version": "2026.12.05-c52758c",
+      "date": "2026-12-05",
+      "changes": "Ask chat: bring back the voice-message mic beside Talk, dictate with the server speech model"
+    },
     {
       "version": "2026.12.05-e96a66f",
       "date": "2026-12-05",

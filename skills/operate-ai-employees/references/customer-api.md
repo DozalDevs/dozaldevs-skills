@@ -452,7 +452,7 @@ If your own screen could not draw a card (a diagram that won't parse, say), `rep
 
 ## Turning speech into text
 
-`transcribe-dictation` (`POST /admin/tenants/:tenantId/voice-transcriptions`, any level) turns a short recording of someone speaking into text, the same way the dashboard's microphone does when a browser can't listen itself. Send `audio_base64` (the file, base64, up to 3 MiB) and `mime_type` (for example `audio/webm`, `audio/ogg`, `audio/mp4`, `audio/mpeg` or `audio/wav`); it answers `{ "text": "..." }`. Nothing is kept: the audio is not stored or logged. A 422 `DICTATION_NOT_HEARD` means no speech was heard, a 503 `DICTATION_UNAVAILABLE` means try again in a minute. Each call is a small cost recorded for the organization, so send a long recording in pieces of a minute or so rather than one huge file.
+`transcribe-dictation` (`POST /admin/tenants/:tenantId/voice-transcriptions`, any level) turns a short recording of someone speaking into text, the same way the dashboard's microphone does wherever the browser can record. Send `audio_base64` (the file, base64, up to 3 MiB) and `mime_type` (for example `audio/webm`, `audio/ogg`, `audio/mp4`, `audio/mpeg` or `audio/wav`); it answers `{ "text": "..." }`. Nothing is kept: the audio is not stored or logged. A 422 `DICTATION_NOT_HEARD` means no speech was heard, a 503 `DICTATION_UNAVAILABLE` means try again in a minute. Each call is a small cost recorded for the organization, so send a long recording in pieces of a minute or so rather than one huge file.
 
 ## Talking out loud with the chat
 
