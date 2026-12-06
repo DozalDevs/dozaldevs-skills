@@ -23,3 +23,10 @@ like a folder, and keeps every saved version.
 - History: `list-document-versions` shows every saved version and who saved it (a person, a key or
   a Dozal and its run); `get-document-version` reads one; `restore-document-version --version <n>
   --base-version <current>` puts it back as a new version.
+- Files on a page (pictures, PDFs, spreadsheets, text files): `hand-over-file` uploads the file and gives a `file_id`.
+  Then `attach-document-file --document-id <id> --file-id <file_id>` adds it last.
+  With `--position <n>` it replaces the file at that position: the old file comes off the page,
+  but it is not deleted from the organization's files.
+  `list-document-attachments` shows a page's files in order; `get-document-attachment-file` returns
+  one file's bytes; `remove-document-attachment --attachment-id <id>` takes it off the page,
+  and it is not deleted from the organization's files either.

@@ -1,9 +1,14 @@
 {
-  "skills_version": "2026.12.06-fb77a90",
+  "skills_version": "2026.12.06-fa4766f",
   "cli_version": "0.6.5",
-  "source_commit": "fb77a9087999aef62d15bdc7c865a4458287ad9b",
-  "content_hash": "010b3f8cf03e2d50496f52e6cec84b23854688195bb22b42d21a90d2c0a97d9a",
+  "source_commit": "fa4766fa5091e0ea2df75f0369301cd8929e80fc",
+  "content_hash": "b0e890298820ac61e87083c5c1855013a0af3c2c68a251997a0be5e0e01bd374",
   "history": [
+    {
+      "version": "2026.12.06-fa4766f",
+      "date": "2026-12-06",
+      "changes": "Documents: attach files to pages and keep brand pictures there"
+    },
     {
       "version": "2026.12.06-fb77a90",
       "date": "2026-12-06",
