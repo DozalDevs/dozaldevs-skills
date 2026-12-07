@@ -17,7 +17,7 @@ One guide per app your AI can act in directly, with every action, what it does a
 - [Google Tasks](apps/googletasks.md): 7 actions
 - [Hostfully](apps/hostfully.md): 17 actions
 - [insideairbnb](apps/insideairbnb.md): 4 actions
-- [Jira](apps/jira.md): 20 actions
+- [Jira](apps/jira.md): 22 actions
 - [job_boards](apps/job_boards.md): 2 actions
 - [MongoDB](apps/mongodb.md): 7 actions
 - [MySQL](apps/mysql.md): 6 actions

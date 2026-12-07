@@ -17,6 +17,7 @@ Each line says when a job needs the ability.
 - Prepare app: When the job needs to get an app working directory ready, starting from the app as it is now.
 - Publish app: When the job needs to check an app it changed and publish it, getting back the preview address.
 - Browse: When the job needs to open a web page in a browser and interact with it by searching, reading, clicking, filling in and pressing keys.
+- Run check: When the job changed code and must prove it passes the repo's lint, type check or tests before it opens or merges a pull request.
 - Execute: When the job needs to run an action in a connected third-party app such as Notion, Linear or Gmail, which can read or change data there.
 - Jira search: When the job needs to search the issues of the connected Jira account and read their full details.
 - List actions: When the job needs to discover which actions a connected Composio app offers and read the inputs one action takes.

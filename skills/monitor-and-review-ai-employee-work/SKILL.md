@@ -2,7 +2,7 @@
 name: monitor-and-review-ai-employee-work
 description: "Use when a human asks whether an AI employee task is done, wants to see its output, or wants to approve or reject its work: is the recap ready, show me what it wrote, approve it, reject and shorten it, why did that run go wrong, show its logs, watch it live. Reads task status via phase_category, drives the approve/reject decision, and reads run logs, activity and live status. Load operate-ai-employees first for auth setup."
 metadata:
-  version: "2026.11.29-6b51992"
+  version: "2026.12.07-717b8f5"
 ---
 
 # Monitor & Review AI Employee Work
@@ -84,7 +84,9 @@ Start with the failed task itself (`get-task`). `failure_reason` is the run's ow
    dozaldevs get-task-status-log "$TASK"
    ```
 
-Don't use `get-task-conversation`. It returns ad-hoc conversations only and is empty for a run of an employee. What the employee was asked and sent is in the task's `output`, the events and the executions.
+4. **Watch its browser:** `dozaldevs list-run-browser-videos "$TASK"` (no sign-ins; links last 1h)
+
+Don't use `get-task-conversation`: it is empty for an employee's run. What it was asked and sent is in its `output`, events and executions.
 
 Say what the logs show, in plain words. They don't always explain a failure. If they don't show a cause, say that and don't guess one. The platform's raw container log is for platform staff only, so don't look for it.
 

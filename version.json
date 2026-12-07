@@ -1,9 +1,14 @@
 {
-  "skills_version": "2026.11.29-6b51992",
-  "cli_version": "0.6.5",
-  "source_commit": "6b5199231b58fbe83aecf8f0a7d70a8bac2949db",
-  "content_hash": "6a066c87dd9b43c581170c8e1eb8de3ae263c5e90f63c4bdfcfb2a875d6495ab",
+  "skills_version": "2026.12.07-717b8f5",
+  "cli_version": "0.6.6",
+  "source_commit": "717b8f572f5d43678ff832c73da2bc5d314b5d41",
+  "content_hash": "233e7dcfff36d9dd8f8990c09ba38ed96232ff426501dedc939b3e44f7b5ed89",
   "history": [
+    {
+      "version": "2026.12.07-717b8f5",
+      "date": "2026-12-07",
+      "changes": "Documents: attach files to pages and keep brand pictures there; Scheduled Dozals with org access act as the owner who turned it on; Let any Dozal run lint, typecheck or tests on a machine sized for the check; Ask chat: bring back the voice-message mic beside Talk, dictate with the server speech model; Saved item read: card expiry as MM/YYYY and the item's field labels on a miss; Record each run browser's session to a private video customers can watch; Stop refusing big sites, files and fetched pages; Save a second, named account when signing in from a saved login; fix: stop running saved tools before the model on ordinary runs; Documents space: storage, one service and the public routes; Read one field of any 1Password item by name; Stop cutting or refusing long text and big lists people and their AI send; Owners can save a first website sign-in from a 1Password login; End an Advanced chat box after it sits unused, not at a fixed 8 hours; A Discord tag starts the Dozal and its answer comes back in the thread; Stop refusing people for run spend, change rounds, daily setup spend and MCP call rates; feat(jira): edit and delete a Jira comment; Keep masked evidence of the page a platform sign-in did not recognize; Tap a sent photo, PDF or text file to see it on its own page; Show a small picture of each photo a person sends in the chat"
+    },
     {
       "version": "2026.11.29-6b51992",
       "date": "2026-11-29",

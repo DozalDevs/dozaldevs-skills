@@ -150,6 +150,8 @@ curl -s -X POST \
 
 This works for every run that is waiting on a person, however it runs. For a run that holds several actions, `approve` approves all of them and `reject` rejects all of them with your `reason`. To decide one action of such a run, use `decide-wait-action`; `get-wait` shows one wait with the exact content of each action it holds.
 
+To attach a file to a request for changes, `start-wait-file-upload` answers a signed link to PUT the bytes to, with no size limit, and the `file_id` that `upload-wait-file` then registers.
+
 To see what's waiting, `GET /admin/tenants/:tenantId/tasks?needs_decision=true` filters the list, and `GET .../tasks/:taskId/pending-approval` lists the requests still open on one run.
 
 ### Watching live
@@ -220,6 +222,29 @@ A Dozal that also runs on a schedule keeps `type: 'scheduled'` and its schedule 
 - **Two Dozals in one channel both save, with a warning.** Whoever tags the app is asked which one they mean.
 - **A Dozal that listens also needs a report channel.** If it has none, the listen channel becomes its report channel and the answer says so. Clearing it while the tag start is on answers `422` with `REPORT_CHANNEL_REQUIRED`.
 - **Some Dozals can't take it.** One that declares a tool with a real-world effect, or, on organizations still on the old engine, one that uses credentials or writes the platform can't hold for the owner, is refused with `422` `SLACK_START_NOT_ALLOWED`. The message says why in plain words and names the apps; `blocker.code` says which rule refused it.
+
+### Starting a run from a Discord tag
+
+The same "answer when someone asks" works in Discord. Someone tags the DozalDevs bot in a server, the Dozal starts with the question, and its answer replaces the bot's "On it…" in a thread under the question.
+
+1. Add the bot to the server with the link `get-discord-server` returns as `add_bot_url`. A person who manages the server opens it and picks the server.
+2. Tie the server to the organization with an Admin key. The id is the server's number from Discord's Copy Server ID:
+
+```sh
+dozaldevs connect-discord-server --data guild_id="$SERVER"
+```
+
+3. Save the server on the Dozal, and optionally one channel of it, the same way as a Slack channel:
+
+```sh
+dozaldevs update-dozal "$DOZAL" --data base_version:="$VERSION" \
+  --data trigger_sources.type=manual --data trigger_sources.discord_mention.guild_id="$SERVER"
+```
+
+- **`connect-discord-server` answers `409` when the bot isn't in that server yet.** Add it with the link first.
+- **Anyone who can post in the server (or that channel) can start it.** A Dozal set to one channel wins over one that hears the whole server.
+- **Only the answer posts on its own.** Every other send or change the run makes through a connected app or the platform waits for the owner in the dashboard.
+- **A run that can't be started, or that ends failed, says so in the thread** in place of "On it…". If Discord itself can't be reached at that moment, the line can't be posted; the run and why it failed are still on the Dozal's page in the dashboard.
 
 `GET .../archetypes/:archetypeId/schedule` and the create and edit responses carry a `schedule_estimate`: runs per day and the price per day. A schedule that runs more than 24 times a day needs a yes before it saves. Send `confirm_frequent_schedule: true` with the same request once a person has seen the estimate. Without it the answer is `422` `FREQUENT_SCHEDULE_NEEDS_CONFIRM` carrying the `schedule_estimate`. An edit that doesn't touch `trigger_sources` is never refused for this.
 
@@ -373,10 +398,7 @@ What your key may run depends on its level and on the action:
 - Member and above run any action, including the ones that pay or refund money, delete data, cancel something, change an access code or password, remove a person's access, or publish something publicly, and actions DozalDevs hasn't classified yet. Nothing waits for approval and nothing is held, so the human gives a key that level only when they trust it with those actions. The action's kind stays on the call in Activity as `hold_kind`.
 - `list-app-actions` shows `allowed_for_you` for each action. For a Viewer key, `null` means the action hasn't been checked yet and is checked the first time someone runs it. The short form of the list has no `description`: to pick an action by what it does, read `get-app-action` for the likely ones, or add `--detailed` to the list for every field. `--detailed` needs dozaldevs 0.5.0 or newer (an older CLI reads the flag as needing a value).
 
-Each call is charged as normal usage and shows on the Billing page as "Direct app calls". Owners and admins see every call, with the key that made it, under "Calls to your apps" on the API Keys page (`list-app-calls`). A call DozalDevs refused (not allowed for your key's level, or the app not connected) is listed too, with `result: "not_run"` and the reason, and is not charged. There are two limits:
-
-- An organization can make a limited number of direct calls a minute. Past it you get `429` with `RATE_LIMITED` and a `Retry-After` header.
-- When the platform's monthly app-call allowance runs short, direct calls pause for everyone with `503` and `DIRECT_APP_BUDGET_REACHED`, so Dozals keep working. Try again later.
+Each call is charged as normal usage and shows on the Billing page as "Direct app calls". Owners and admins see every call, with the key that made it, under "Calls to your apps" on the API Keys page (`list-app-calls`). A call DozalDevs refused (not allowed for your key's level, or the app not connected) is listed too, with `result: "not_run"` and the reason, and is not charged. There is no per-minute limit in normal use. Only a runaway is stopped: the same call made 60 times in a minute, or more than 840 calls in a minute from one organization, gets `429` with `RATE_LIMITED` and a `Retry-After` header, and every other call goes on. When the platform's monthly app-call allowance runs short, direct calls pause for everyone with `503` and `DIRECT_APP_BUDGET_REACHED`, so Dozals keep working. Try again later. When the app itself answers `429`, the call waits and tries again within its own 90-second window; if the window has too little time left for another try, you get the app's `429` answer.
 
 ## Reading a photo or a file
 
@@ -388,7 +410,7 @@ dozaldevs hand-over-file --data file_name=receipt.jpg --data content_base64="$(b
 
 `reading.text` is what the file says: every word and number of a photo, a PDF page by page, a sheet as tables. iPhone HEIC photos work. A number two readings of the picture disagree on is marked `[not sure, could be …]`, and something nobody can read is `[unreadable]`; pass those on as they are, never as a guess. When `reading.next` is not null the file is long: read on with `dozaldevs read-file "$FILE_ID" --data from="$NEXT"`. A file up to 20 MB is kept privately for the organization. A 503 `FILE_READER_UNAVAILABLE` kept the file: read it again in a minute with `read-file` and the `file_id` it names.
 
-A voice recording (WebM, MP4/M4A, OGG or WAV) is a file too: `reading.text` is the words said in it. `get-voice-message` (`GET /admin/tenants/:tenantId/files/:fileId/voice`, member and up) answers a voice file's recording as audio, to play it back; any other kind of file is a 404.
+A voice recording (WebM, MP4/M4A, OGG or WAV) is a file too: `reading.text` is the words said in it. `get-voice-message` (`GET /admin/tenants/:tenantId/files/:fileId/voice`, member and up) answers a voice file's recording as audio, to play it back; any other kind of file is a 404. `get-sent-photo-picture` (`GET /admin/tenants/:tenantId/files/:fileId/picture`, member and up) answers a small WebP picture of a photo, at most 160 px on its longer side, for showing it beside its name; any other kind of file is a 404. `view-sent-file` (`GET /admin/tenants/:tenantId/files/:fileId/view`, member and up) answers a sent photo (as WebP, at most 2048 px), PDF or text file so the person can see it again; a spreadsheet or voice file is a 404.
 
 ## Reading a website with its saved sign-in
 
@@ -401,6 +423,14 @@ To look, click or type on a website the organization saved a sign-in for, `open-
 ## Signing in with a login saved in 1Password
 
 When the organization connected 1Password, `get-saved-login` (`--data website=shop.example.com`) hands back one website's username, password and current one-time code. It needs a person's own admin or owner key, matches the website's address exactly (never lists the vault), and tells every owner who read which website. Use it to sign in for the person; never store or print the password.
+
+For an item with no website (a payment card, a secure note, an API key), `get-saved-item-field` (`--data item="Company Card" --data field=number`) finds the item by its name, part of its name or a website and hands back only the one field asked for. It needs the same kind of key and tells every owner which item was read. When several items match it answers `409` with their names in `matching_items` (and the number left out in `more_matching`); ask again with one exact name. Never print the value.
+
+A card's expiry (a month-and-year field) comes back as `MM/YYYY`. When the field is not found, the `404` lists the item's field labels in `available_fields` (at most 20, never values), so ask again with one of those names (a field with no value is listed but still comes back not found).
+
+## Saving a website sign-in from a login in 1Password
+
+To save a first sign-in for a website without a person at a browser, `sign-in-with-saved-login` (`POST /admin/tenants/:tenantId/browser-sessions/sign-in-with-saved-login`, `{"site_key": "...", "start_url": "https://...", "username": "..."}`) signs in on that website's sign-in page with the 1Password login for that username and saves the result like a person's sign-in. It needs an owner key, answers `202` and signs in in the background. Read the outcome with `GET /admin/tenants/:tenantId/browser-sessions`: the website ends `signed_in`, or `failed` with code `SAVED_LOGIN_NOT_SIGNED_IN`. To keep a second account beside the website's first sign-in (two Google accounts, say), add `"account_name": "Demo"`: it is saved as that account and never replaces the first. Later renewals use the same username. If the website asks for a code from a phone, the person signs in instead.
 
 ## Charts, diagrams and documents as pictures and files
 
@@ -422,7 +452,7 @@ If your own screen could not draw a card (a diagram that won't parse, say), `rep
 
 ## Turning speech into text
 
-`transcribe-dictation` (`POST /admin/tenants/:tenantId/voice-transcriptions`, any level) turns a short recording of someone speaking into text, the same way the dashboard's microphone does when a browser can't listen itself. Send `audio_base64` (the file, base64, up to 3 MiB) and `mime_type` (for example `audio/webm`, `audio/ogg`, `audio/mp4`, `audio/mpeg` or `audio/wav`); it answers `{ "text": "..." }`. Nothing is kept: the audio is not stored or logged. A 422 `DICTATION_NOT_HEARD` means no speech was heard, a 503 `DICTATION_UNAVAILABLE` means try again in a minute. Each call is a small cost recorded for the organization, so send a long recording in pieces of a minute or so rather than one huge file.
+`transcribe-dictation` (`POST /admin/tenants/:tenantId/voice-transcriptions`, any level) turns a short recording of someone speaking into text, the same way the dashboard's microphone does wherever the browser can record. Send `audio_base64` (the file, base64, up to 3 MiB) and `mime_type` (for example `audio/webm`, `audio/ogg`, `audio/mp4`, `audio/mpeg` or `audio/wav`); it answers `{ "text": "..." }`. Nothing is kept: the audio is not stored or logged. A 422 `DICTATION_NOT_HEARD` means no speech was heard, a 503 `DICTATION_UNAVAILABLE` means try again in a minute. Each call is a small cost recorded for the organization, so send a long recording in pieces of a minute or so rather than one huge file.
 
 ## Talking out loud with the chat
 
