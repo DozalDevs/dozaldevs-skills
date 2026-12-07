@@ -9,9 +9,7 @@ The actions your AI can run on Jira through DozalDevs. They are the same tools a
 | `ADD_COMMENT`           | changes               | Add a comment to a Jira issue                                                                     |
 | `ASSIGN_ISSUE`          | changes               | Assign a Jira issue to a person, or leave it unassigned                                           |
 | `CREATE_ISSUE`          | changes               | Create a Jira issue in a project                                                                  |
-| `DELETE_COMMENT`        | changes (delete data) | Delete one comment from a Jira issue                                                              |
 | `DELETE_ISSUE`          | changes (delete data) | Delete a Jira issue permanently                                                                   |
-| `EDIT_COMMENT`          | changes               | Change the text of a comment on a Jira issue                                                      |
 | `EDIT_ISSUE`            | changes               | Change a Jira issue's fields: summary, description, priority, labels, due date or any other field |
 | `FIND_USERS`            | reads                 | Find Jira users by name or email, to get their account id                                         |
 | `GET_CREATE_FIELDS`     | reads                 | List the fields of a Jira issue type in a project, and which ones are required to create it       |
