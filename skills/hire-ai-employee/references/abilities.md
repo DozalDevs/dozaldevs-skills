@@ -26,6 +26,8 @@ Each line says when a job needs the ability.
 - Api call: When the job needs to change a connected GitHub repository: write a file, open or update an issue or pull request, comment, label or create a branch.
 - Api get: When the job needs to read files, issues, pull requests, commits or branches from a connected GitHub repository.
 - Get token: When the job needs a short-lived GitHub access token so it can read or change code in a connected GitHub repository.
+- Request review: When the job changed code in a connected GitHub repository and the change needs its code review before it can merge.
+- Review status: When the job asked for a code review and needs its result.
 - Generate: When the job needs to create a new picture from a written description, including any exact words the picture must carry.
 - List cities: When the job needs to look up which United States cities have public Inside Airbnb listing data.
 - List hosts: When the job needs to look up the hosts with many listings in one city from public Inside Airbnb data, biggest first.

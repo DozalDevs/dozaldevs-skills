@@ -1,9 +1,14 @@
 {
-  "skills_version": "2026.12.07-91d5017",
+  "skills_version": "2026.12.07-ccbf219",
   "cli_version": "0.6.6",
-  "source_commit": "91d501786bcfa7202a8ce980c04bdd1356f6f594",
-  "content_hash": "b257b730a4dc968994638b49f5668cbdbdefc5a5e0714fd346a07915151f1e61",
+  "source_commit": "ccbf219972787cc33b3282d69129f70a05790070",
+  "content_hash": "b800a1547aaff44385c929aacfcb159fab7429d3897aa1ba202ef821dcd8e7f7",
   "history": [
+    {
+      "version": "2026.12.07-ccbf219",
+      "date": "2026-12-07",
+      "changes": "Assistants can ask for a code review and get the merge gate's pass line"
+    },
     {
       "version": "2026.12.07-91d5017",
       "date": "2026-12-07",
