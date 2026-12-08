@@ -1,9 +1,14 @@
 {
-  "skills_version": "2026.12.08-4204daf",
+  "skills_version": "2026.12.08-dff7fa0",
   "cli_version": "0.6.6",
-  "source_commit": "4204dafa955cdb49b461fab55e23610b798411d0",
-  "content_hash": "5f03e546de065fbbe37b16b7e3b82d5609aea4e9b6826830dec3bada58e59ed4",
+  "source_commit": "dff7fa03021fa217ef224dc68f1b848c402e9da7",
+  "content_hash": "371205cd76f451b553ff093de67ba61b87c14c6a44175eb750dffc65318d766a",
   "history": [
+    {
+      "version": "2026.12.08-dff7fa0",
+      "date": "2026-12-08",
+      "changes": "Mark all messages as read in one press"
+    },
     {
       "version": "2026.12.08-4204daf",
       "date": "2026-12-08",
