@@ -1,9 +1,14 @@
 {
-  "skills_version": "2026.12.08-53f41bd",
+  "skills_version": "2026.12.08-4204daf",
   "cli_version": "0.6.6",
-  "source_commit": "53f41bd9740a27b9222a28ee519cd2ca7b5f820e",
-  "content_hash": "e4050508ef79d8145830aa62c6e9ce3892c488a66629a9ca804a0eed5d800eed",
+  "source_commit": "4204dafa955cdb49b461fab55e23610b798411d0",
+  "content_hash": "5f03e546de065fbbe37b16b7e3b82d5609aea4e9b6826830dec3bada58e59ed4",
   "history": [
+    {
+      "version": "2026.12.08-4204daf",
+      "date": "2026-12-08",
+      "changes": "Sign-in codes inbox: forward texted codes from the owner's phone so sign-ins finish by themselves"
+    },
     {
       "version": "2026.12.08-53f41bd",
       "date": "2026-12-08",
