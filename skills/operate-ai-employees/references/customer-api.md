@@ -430,6 +430,8 @@ When the organization connected 1Password, `get-saved-login` (`--data website=sh
 
 For an item with no website (a payment card, a secure note, an API key), `get-saved-item-field` (`--data item="Company Card" --data field=number`) finds the item by its name, part of its name or a website and hands back only the one field asked for. It needs the same kind of key and tells every owner which item was read. When several items match it answers `409` with their names in `matching_items` (and the number left out in `more_matching`); ask again with one exact name. Never print the value.
 
+Before asking a person to save a login, run `list-saved-login-vaults` to get the exact names of the vaults the connection reads, and name one of them; a login saved anywhere else is never found. It returns vault names only, never an item, and needs the same admin or owner key.
+
 A card's expiry (a month-and-year field) comes back as `MM/YYYY`. When the field is not found, the `404` lists the item's field labels in `available_fields` (at most 20, never values), so ask again with one of those names (a field with no value is listed but still comes back not found).
 
 ## Saving a website sign-in from a login in 1Password

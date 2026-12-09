@@ -1,9 +1,14 @@
 {
-  "skills_version": "2026.12.09-74f1080",
+  "skills_version": "2026.12.09-3e22211",
   "cli_version": "0.6.6",
-  "source_commit": "74f1080e45766e745e1f3011fb287eb7ce62e926",
-  "content_hash": "718fa0e3456d9af2a998de1af9a77be240fb5637d345713d2493f332c1bed320",
+  "source_commit": "3e222111c911696bbdf2315397512e65c28c7831",
+  "content_hash": "76ee220dd1fe4f54271fb84a443642fc74ebf5a8a01eaa7ef6670a7168d40f8d",
   "history": [
+    {
+      "version": "2026.12.09-3e22211",
+      "date": "2026-12-09",
+      "changes": "Saved logins: name the vaults the 1Password connection reads"
+    },
     {
       "version": "2026.12.09-74f1080",
       "date": "2026-12-09",
