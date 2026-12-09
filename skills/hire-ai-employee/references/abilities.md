@@ -31,7 +31,7 @@ Each line says when a job needs the ability.
 - Search (Documents): When the job needs what the organization wrote down about something: a policy, a procedure, a guide.
 - Read (Files): When the job needs what a photo, scan, PDF, spreadsheet or text file says, such as the figures on a receipt, bill or statement.
 - Api call: When the job needs to change a connected GitHub repository: write a file, open or update an issue or pull request, comment, label or create a branch.
-- Api get: When the job needs to read files, issues, pull requests, commits or branches from a connected GitHub repository.
+- Api get: When the job needs to read files, issues, pull requests, commits, branches or CI runs and job logs from a connected GitHub repository.
 - Full app: When the job changed an app in a connected repository and needs to see the changed pages running with test data before calling the change done.
 - Get token: When the job needs a short-lived GitHub access token so it can read or change code in a connected GitHub repository.
 - Request review: When the job changed code in a connected GitHub repository and the change needs its code review before it can merge.

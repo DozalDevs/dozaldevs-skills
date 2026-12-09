@@ -1,9 +1,14 @@
 {
-  "skills_version": "2026.12.09-a7917d7",
+  "skills_version": "2026.12.09-74f1080",
   "cli_version": "0.6.6",
-  "source_commit": "a7917d7a0931220259e4c704fd3b207e155d4569",
-  "content_hash": "545377e3ad2c432ab54875d37be43e789f859a02467c47989143200047a8247a",
+  "source_commit": "74f1080e45766e745e1f3011fb287eb7ce62e926",
+  "content_hash": "718fa0e3456d9af2a998de1af9a77be240fb5637d345713d2493f332c1bed320",
   "history": [
+    {
+      "version": "2026.12.09-74f1080",
+      "date": "2026-12-09",
+      "changes": "Let a coding Dozal read CI runs and job logs"
+    },
     {
       "version": "2026.12.09-a7917d7",
       "date": "2026-12-09",
