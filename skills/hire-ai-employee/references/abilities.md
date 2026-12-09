@@ -22,7 +22,14 @@ Each line says when a job needs the ability.
 - Jira search: When the job needs to search the issues of the connected Jira account and read their full details.
 - List actions: When the job needs to discover which actions a connected Composio app offers and read the inputs one action takes.
 - Call: When the job needs to call a customer-defined web endpoint by name, filling in its placeholders and optionally sending a body.
-- Read: When the job needs what a photo, scan, PDF, spreadsheet or text file says, such as the figures on a receipt, bill or statement.
+- Create: When the job is to write something down for the organization to keep: a guide, notes, a procedure.
+- Edit: When the job is to update something the organization keeps written down.
+- History: When the job needs to know how a page changed, or which version to go back to.
+- List: When the job needs to find which pages the organization keeps, or where a page sits.
+- Read (Documents): When the job needs the full text of a page found by searching or listing.
+- Restore: When the job is to undo a change to a page.
+- Search (Documents): When the job needs what the organization wrote down about something: a policy, a procedure, a guide.
+- Read (Files): When the job needs what a photo, scan, PDF, spreadsheet or text file says, such as the figures on a receipt, bill or statement.
 - Api call: When the job needs to change a connected GitHub repository: write a file, open or update an issue or pull request, comment, label or create a branch.
 - Api get: When the job needs to read files, issues, pull requests, commits or branches from a connected GitHub repository.
 - Full app: When the job changed an app in a connected repository and needs to see the changed pages running with test data before calling the change done.
@@ -36,7 +43,7 @@ Each line says when a job needs the ability.
 - Nearby homes: When the job needs to build a list of nearby under-booked homes owned by a single owner, from public Inside Airbnb data.
 - Get application form: When the job needs to know what a job application form will ask before applying.
 - List postings: When the job needs to find open roles posted on companies' own careers pages.
-- Search: When the job needs to read the organization's stored knowledge, shared or about one entity.
+- Search (Knowledge_base): When the job needs to read the organization's stored knowledge, shared or about one entity.
 - Approved text: When the job needs to save the approved text of a run, with an optional closing line, so a later step can send it unchanged.
 - Assemble output: When the job needs to join written commentary onto a finished report and prepare the final message and its record for submission.
 - Build report: When the job needs to build a report from counted figures and keep a record of it for later runs.
