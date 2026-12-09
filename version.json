@@ -1,9 +1,14 @@
 {
-  "skills_version": "2026.12.08-3821e65",
+  "skills_version": "2026.12.09-a7917d7",
   "cli_version": "0.6.6",
-  "source_commit": "3821e65441bfbef8abd6493e6ee989d4a29cfe21",
-  "content_hash": "13c539689a196ebf35440dc5e088ccf788e7b88a653fa98dcfe5c93e6c7881b7",
+  "source_commit": "a7917d7a0931220259e4c704fd3b207e155d4569",
+  "content_hash": "545377e3ad2c432ab54875d37be43e789f859a02467c47989143200047a8247a",
   "history": [
+    {
+      "version": "2026.12.09-a7917d7",
+      "date": "2026-12-09",
+      "changes": "Every Dozal job gets an inbox for news sent while it runs"
+    },
     {
       "version": "2026.12.08-3821e65",
       "date": "2026-12-08",

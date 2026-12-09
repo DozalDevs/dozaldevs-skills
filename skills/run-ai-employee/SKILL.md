@@ -2,7 +2,7 @@
 name: run-ai-employee
 description: "Use when a human wants to run, trigger, start, or test-run an existing AI employee, e.g. run the recap bot now, kick off the guest responder, or run it once per topic from a list of inputs. Triggers the employee, can dry-run to list required inputs, and hands back task handles without blocking. Load operate-ai-employees first for auth; use monitor-and-review-ai-employee-work to check the result."
 metadata:
-  version: "2026.12.08-3821e65"
+  version: "2026.12.09-a7917d7"
 ---
 
 # Run an AI Employee
@@ -55,6 +55,10 @@ Respond right away, do NOT wait for completion:
 > "Started! Your **Weekly Recap Writer** is on it (task `a1b2c3d4`). It usually takes a few minutes. Ask me 'is the recap done?' whenever and I'll check."
 
 Then **stop**. The human controls when to check.
+
+## Send news to a run that is still going
+
+When the human has something new for a run that has not finished ("a booking just came in, use that too"), send it to that run with `send-task-message --task-id <id> --text "<the news>"`. The run reads it at its next pause. A 409 `TASK_NOT_RUNNING` means the run already ended: start a fresh run with the news instead.
 
 ## Checking later
 
