@@ -1,9 +1,14 @@
 {
-  "skills_version": "2026.12.09-3e22211",
+  "skills_version": "2026.12.11-0f1c0c4",
   "cli_version": "0.6.6",
-  "source_commit": "3e222111c911696bbdf2315397512e65c28c7831",
-  "content_hash": "76ee220dd1fe4f54271fb84a443642fc74ebf5a8a01eaa7ef6670a7168d40f8d",
+  "source_commit": "0f1c0c4e53c17dab3c639fcdc60444e3aed0ca5f",
+  "content_hash": "8a49e696762ff4713388cee59b22b50001db69e556d861cce2c86f9d39631e6f",
   "history": [
+    {
+      "version": "2026.12.11-0f1c0c4",
+      "date": "2026-12-11",
+      "changes": "Show the Dozal's guess beside your answer, and how often it guesses right"
+    },
     {
       "version": "2026.12.09-3e22211",
       "date": "2026-12-09",
