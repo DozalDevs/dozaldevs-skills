@@ -1,9 +1,14 @@
 {
-  "skills_version": "2026.12.11-0f1c0c4",
+  "skills_version": "2026.12.11-ecfea7d",
   "cli_version": "0.6.6",
-  "source_commit": "0f1c0c4e53c17dab3c639fcdc60444e3aed0ca5f",
-  "content_hash": "8a49e696762ff4713388cee59b22b50001db69e556d861cce2c86f9d39631e6f",
+  "source_commit": "ecfea7dbdda6f15d29b7e984bb2e731352a41064",
+  "content_hash": "39051d56a90f5168d16808b81ce6bb5f31c58177166c37506f02ba996a76112a",
   "history": [
+    {
+      "version": "2026.12.11-ecfea7d",
+      "date": "2026-12-11",
+      "changes": "Tell Dozals to read a sheet's whole header row"
+    },
     {
       "version": "2026.12.11-0f1c0c4",
       "date": "2026-12-11",

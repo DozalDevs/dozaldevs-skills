@@ -23,5 +23,7 @@ Written for Dozals, so an action is named by its slug in lowercase with dashes (
 
 - Every Google Sheets tool works on the spreadsheets of the Google account your organization connected. Spreadsheets are identified by id: find it with `search-spreadsheets` when you only have a name, and `get-sheet-names` for its tab names. Search only finds spreadsheets created through DozalDevs, so when a spreadsheet you expect is not found, ask for its link instead of concluding it does not exist.
 - To read: `values-get` (one range), `batch-get` (several ranges at once), `lookup-spreadsheet-row` (the first row containing some text), `get-spreadsheet-info` (tabs and properties).
+- To check a tab's headers or columns, read the whole tab (`Sheet1`) or the whole header row (`Sheet1!1:1`). Never read a range you guessed (`Sheet1!A1:F100`): a person may add or move a column, and a narrower range hides the columns past it.
+- Before saying a header is missing, read the whole row it should be in. When it is still missing, name the missing header and list the headers you did see.
 - To write: `values-update` (the values are a JSON list of rows, e.g. `[["a","b"],["c","d"]]`, and a value input option such as `USER_ENTERED`), `format-cell`, `update-dimension-properties` (row and column size or visibility) and `update-sheet-properties` (a tab's title, frozen rows and so on). These are writes and may wait for a person's approval.
 - A 403 means the connected person lacks access to that spreadsheet; say so plainly instead of retrying.
