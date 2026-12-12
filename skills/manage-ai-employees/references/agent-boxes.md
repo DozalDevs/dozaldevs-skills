@@ -14,6 +14,12 @@ It answers `{ id, org_access_enabled }`, or `404 NOT_FOUND` for an unknown id. O
 
 What a flagged Dozal gets: when a person starts a run (Run now) and is still a member, the run gets a key in `DOZALDEVS_API_KEY` at that person's current role, capped at Admin and never Owner. It lasts about 65 minutes and nothing revokes it early. A run no person started (a schedule, a handoff, `run-dozal` from an API key) acts as the Dozal's sponsor: the owner who turned organization access on, while still an owner, gets the same kind of key at their role capped at Admin. If that sponsor is gone or no longer an owner, the run gets no key and its `api/` tools fail with a message saying an owner must turn organization access on again. That message is the answer, not a bug to retry.
 
+`set-dozal-own-ai` (`setDozalOwnAi`; Owner, same shape as `set-dozal-org-access`; the CLI names each command from its operation id) turns on or off whether one Dozal's runs use the organization's own AI address. Off is the default: the Dozal runs on the platform's models even when the organization has an address saved. It answers `{ id, uses_own_ai }`.
+
+```sh
+dozaldevs set-dozal-own-ai "$DOZAL" --data enabled:=true
+```
+
 ## Agent boxes
 
 A box is a hosted browser agent, already logged in to the organization with the `dozaldevs` CLI. It belongs to one person and acts at that person's own level (never above Admin). Needs **Member**. An API key may start one for the member who made it, and the box's level can't be above the key's own.

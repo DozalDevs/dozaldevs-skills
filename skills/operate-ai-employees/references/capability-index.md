@@ -49,6 +49,7 @@ A command a job does not list yet is still callable: `dozaldevs help` lists them
 | Open, read and close a website's live draft | `manage-ai-employees` | references/site-drafts.md, "Live drafts of a website" | `close-site-draft` `get-site-draft` `list-site-draft-changes` `open-site-draft` `redo-site-draft-change` `undo-site-draft-change` |
 | Start, open and stop an agent box | `manage-ai-employees` | references/agent-boxes.md, "Agent boxes" | `create-agent-box-link` `get-agent-box` `get-agent-box-availability` `list-agent-boxes` `start-agent-box` `stop-agent-box` `stop-agent-boxes` |
 | Turn a Dozal's access to the organization's API on or off | `manage-ai-employees` | references/agent-boxes.md, "Organization access for a Dozal" | `set-dozal-org-access` |
+| Turn on or off whether a Dozal uses the organization's own AI address | `manage-ai-employees` | references/agent-boxes.md, "Organization access for a Dozal" | `set-dozal-own-ai` |
 | Save an edit chat and read what the save changed | `manage-ai-employees` | references/checking-and-undoing.md, "What a save changed" | `apply-hiring-chat` |
 | List a Dozal's edits and revert one | `manage-ai-employees` | references/checking-and-undoing.md, "Undo a change" | `list-dozal-edits` `revert-dozal-edit` |
 | See what teammates suggested for a Dozal, and approve or decline it | `manage-ai-employees` | references/checking-and-undoing.md, "Review what teammates suggested" | `get-dozal-looked-after-by` `list-dozal-team-suggestions` `decide-dozal-proposal` |

@@ -1,9 +1,14 @@
 {
-  "skills_version": "2026.12.12-6da7c58",
+  "skills_version": "2026.12.12-d39747e",
   "cli_version": "0.6.7",
-  "source_commit": "6da7c58c142c714332b6fe9703e8ed844dbdaaab",
-  "content_hash": "fdf26339d9816ce407b7356ebe3f9febd33f0d20d3bec90f13f741b4cea8f221",
+  "source_commit": "d39747e2fc70bf9eab229fc86072a14cc2de9771",
+  "content_hash": "a4e9219082fa668d7d35485c61e590392ea75718514e5dbb576f61667deb2ebc",
   "history": [
+    {
+      "version": "2026.12.12-d39747e",
+      "date": "2026-12-12",
+      "changes": "Only a Dozal switched on uses its organization's own AI address"
+    },
     {
       "version": "2026.12.12-6da7c58",
       "date": "2026-12-12",
