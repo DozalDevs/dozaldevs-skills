@@ -1,9 +1,14 @@
 {
-  "skills_version": "2026.12.12-bd4acbb",
-  "cli_version": "0.6.6",
-  "source_commit": "bd4acbbdd289cd745e2dba04c225fd3047fe38a0",
-  "content_hash": "4095186e03f5e88640458507bbd482e7e4ef83d1a249cf5ff989950ce31b2860",
+  "skills_version": "2026.12.12-6da7c58",
+  "cli_version": "0.6.7",
+  "source_commit": "6da7c58c142c714332b6fe9703e8ed844dbdaaab",
+  "content_hash": "fdf26339d9816ce407b7356ebe3f9febd33f0d20d3bec90f13f741b4cea8f221",
   "history": [
+    {
+      "version": "2026.12.12-6da7c58",
+      "date": "2026-12-12",
+      "changes": "Daily page-open limit per saved sign-in"
+    },
     {
       "version": "2026.12.12-bd4acbb",
       "date": "2026-12-12",
