@@ -2,7 +2,7 @@
 name: hire-ai-employee
 description: "Use when a human wants to create, hire, activate, or set up a new AI employee from a plain-English description, e.g. wanting something that writes a weekly recap or replies to guest messages. Drives the Hiring Dozal's multi-turn setup wizard (the hiring chat), relays its button questions (show me first or just send it) to the human, and hires the finished Dozal. Use it for any new-employee request. Load operate-ai-employees first for auth and base-URL setup."
 metadata:
-  version: "2026.12.11-ecfea7d"
+  version: "2026.12.12-97da1cd"
 ---
 
 # Hire an AI Employee
@@ -52,6 +52,12 @@ dozaldevs send-hiring-message "$CHAT" --data message="" --data turn_seq:="$SEQ" 
 6. **Stop when ready:** `presented` is `true`, `open_questions` is empty and `draft` is set.
 
 A long, specific first message (when it runs, what it produces, where results go, which apps) usually gets straight to a finished Dozal. "Make me a bot" always gets questions. Keep going until it's ready; stopping after the first question is the most common mistake.
+
+To fill in the business's details, first ask the human whether the business is on Google. If it is, look it up by its name (best with the city) and show up to three matches to pick from, plus a "none of these" choice. An empty list means Google has nothing under that name: ask for the city and try once more, or carry on with the name and city they gave.
+
+```sh
+dozaldevs search-google-business --q "$NAME_AND_CITY"
+```
 
 ## The questions the platform asks itself
 

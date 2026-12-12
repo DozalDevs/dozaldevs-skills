@@ -1,9 +1,14 @@
 {
-  "skills_version": "2026.12.11-ecfea7d",
+  "skills_version": "2026.12.12-97da1cd",
   "cli_version": "0.6.6",
-  "source_commit": "ecfea7dbdda6f15d29b7e984bb2e731352a41064",
-  "content_hash": "39051d56a90f5168d16808b81ce6bb5f31c58177166c37506f02ba996a76112a",
+  "source_commit": "97da1cd444eeb17d6ec6f69a9883cea4065b4989",
+  "content_hash": "ceb369a5b53d2c1bb8974e8896987b654359d7ab3f82816533fc0714b67bad3c",
   "history": [
+    {
+      "version": "2026.12.12-97da1cd",
+      "date": "2026-12-12",
+      "changes": "Let a person pass a robot check in a waiting run's browser; Find the customer's business on Google in the first chat"
+    },
     {
       "version": "2026.12.11-ecfea7d",
       "date": "2026-12-11",
