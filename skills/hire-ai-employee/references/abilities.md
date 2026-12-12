@@ -29,6 +29,7 @@ Each line says when a job needs the ability.
 - Read (Documents): When the job needs the full text of a page found by searching or listing.
 - Restore: When the job is to undo a change to a page.
 - Search (Documents): When the job needs what the organization wrote down about something: a policy, a procedure, a guide.
+- Send reply: When the job answers an email forwarded to the business address.
 - Read (Files): When the job needs what a photo, scan, PDF, spreadsheet or text file says, such as the figures on a receipt, bill or statement.
 - Api call: When the job needs to change a connected GitHub repository: write a file, open or update an issue or pull request, comment, label or create a branch.
 - Api get: When the job needs to read files, issues, pull requests, commits, branches or CI runs and job logs from a connected GitHub repository.

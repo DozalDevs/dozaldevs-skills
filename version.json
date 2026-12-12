@@ -1,9 +1,14 @@
 {
-  "skills_version": "2026.12.12-d39747e",
+  "skills_version": "2026.12.12-f47cf99",
   "cli_version": "0.6.7",
-  "source_commit": "d39747e2fc70bf9eab229fc86072a14cc2de9771",
-  "content_hash": "a4e9219082fa668d7d35485c61e590392ea75718514e5dbb576f61667deb2ebc",
+  "source_commit": "f47cf99907eeb2135326522c7c64b9a992daaee7",
+  "content_hash": "a3a5b47856270195d0ab4ee472fab6022a039056ff297a4d708a39473ec2007d",
   "history": [
+    {
+      "version": "2026.12.12-f47cf99",
+      "date": "2026-12-12",
+      "changes": "Reply to forwarded email from the business's own address"
+    },
     {
       "version": "2026.12.12-d39747e",
       "date": "2026-12-12",
