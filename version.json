@@ -1,9 +1,14 @@
 {
-  "skills_version": "2026.12.12-97da1cd",
+  "skills_version": "2026.12.12-c064541",
   "cli_version": "0.6.6",
-  "source_commit": "97da1cd444eeb17d6ec6f69a9883cea4065b4989",
-  "content_hash": "ceb369a5b53d2c1bb8974e8896987b654359d7ab3f82816533fc0714b67bad3c",
+  "source_commit": "c06454196a6f573840b679f33de8bd39ee3775af",
+  "content_hash": "4d532063b3fffb75d5b26514bb7fc616d5bc5d37741743cb5706f1c3f6ce02a8",
   "history": [
+    {
+      "version": "2026.12.12-c064541",
+      "date": "2026-12-12",
+      "changes": "Email forwarding backup for providers that can't connect"
+    },
     {
       "version": "2026.12.12-97da1cd",
       "date": "2026-12-12",

@@ -41,6 +41,7 @@ A command a job does not list yet is still callable: `dozaldevs help` lists them
 | Read, resume and run a Dozal's schedule | `manage-ai-employees` | SKILL.md, "Schedules" | `get-dozal-schedule` `list-schedules` `resume-dozal-schedule` `run-schedule-now` |
 | Give a Dozal the tools of an app its steps need | `manage-ai-employees` | references/app-access.md, "Giving an employee an app it needs" | `give-dozal-app-access` |
 | Connect Slack, GitHub and other apps | `manage-ai-employees` | SKILL.md, "Connections" | `list-integrations` `list-integrations-needing-attention` `start-app-connection` `start-github-install` `start-slack-install` |
+| Forward business email to a Dozal when the mailbox can't be connected | `manage-ai-employees` | SKILL.md, "Connections" | `get-email-forwarding` `set-email-forwarding` |
 | Look up the person's business on Google to fill in its details | `hire-ai-employee` | SKILL.md, "How the chat works" | `search-google-business` |
 | List members and invitations, and revoke an invitation | `manage-ai-employees` | SKILL.md, "Members and invitations" | `list-invitations` `list-members` `revoke-invitation` |
 | List the organization's custom roles and the record of role changes | `manage-ai-employees` | references/roles.md, "Custom roles and role changes" | `list-custom-roles` `list-role-changes` |

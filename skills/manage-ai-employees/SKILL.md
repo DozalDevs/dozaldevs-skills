@@ -2,7 +2,7 @@
 name: manage-ai-employees
 description: "Use when a human wants to see, list, pause, reactivate, rename or inspect their existing AI employees (config, status active/paused/draft), or manage connected apps, schedules, handoffs, members and invitations, usage and bills, e.g. what employees do I have, pause the recap bot, how did last Friday go. Not for running one now (run-ai-employee), a task's output, approval or logs (monitor-and-review-ai-employee-work), or creating one (hire-ai-employee). Load operate-ai-employees first."
 metadata:
-  version: "2026.12.12-97da1cd"
+  version: "2026.12.12-c064541"
 ---
 
 # Manage AI Employees
@@ -77,7 +77,8 @@ dozaldevs start-slack-install
 dozaldevs start-github-install
 ```
 
-GitHub's "link an installation that already exists" is a person's job (`403 PERSON_ONLY`). Confirm before disconnecting anything: employees that use it stop working. Failed sign-in's page: `references/sign-in-evidence.md`. Docs: `references/documents.md`.
+GitHub's "link an installation that already exists" is a person's job (`403 PERSON_ONLY`). Confirm before disconnecting anything: employees that use it stop working. Failed sign-in's page: `references/sign-in-evidence.md`. Docs: `references/documents.md`. Forwarding (`get-email-forwarding`, `set-email-forwarding`): `references/forwarding.md`.
+
 
 ## Schedules
 
@@ -86,7 +87,7 @@ dozaldevs list-schedules
 dozaldevs get-dozal-schedule "$DOZAL"
 ```
 
-Scheduled employees with their next run, and one employee's next and last run. To change the timing, edit it as above. `run-schedule-now` (it takes the employee's `$SLUG`) makes the next scheduled run start now, and `resume-dozal-schedule` switches a scheduled employee back on after repeated failures paused it. Find out why it failed first (`monitor-and-review-ai-employee-work`).
+Scheduled employees with their next run, and one employee's next and last run. Change timing as above. `run-schedule-now` (it takes the employee's `$SLUG`) starts the next run now, and `resume-dozal-schedule` switches one back on after repeated failures paused it. Find why first (`monitor-and-review-ai-employee-work`).
 
 ```sh
 dozaldevs run-schedule-now "$SLUG"
