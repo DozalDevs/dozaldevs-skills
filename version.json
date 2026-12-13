@@ -1,9 +1,14 @@
 {
-  "skills_version": "2026.12.12-f47cf99",
+  "skills_version": "2026.12.13-a72f20e",
   "cli_version": "0.6.7",
-  "source_commit": "f47cf99907eeb2135326522c7c64b9a992daaee7",
-  "content_hash": "a3a5b47856270195d0ab4ee472fab6022a039056ff297a4d708a39473ec2007d",
+  "source_commit": "a72f20ecedb8ba63ebe8d6db5c6d16868a1f78d6",
+  "content_hash": "82f4cdcc068107f66cb135a157f9c6281d3ab0d5c516b72493e0c41631b938bf",
   "history": [
+    {
+      "version": "2026.12.13-a72f20e",
+      "date": "2026-12-13",
+      "changes": "Dozals run their tests on a throwaway test machine before opening a PR"
+    },
     {
       "version": "2026.12.12-f47cf99",
       "date": "2026-12-12",
