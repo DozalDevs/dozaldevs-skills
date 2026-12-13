@@ -2,7 +2,7 @@
 name: manage-ai-employees
 description: "Use when a human wants to see, list, pause, reactivate, rename or inspect their existing AI employees (config, status active/paused/draft), or manage connected apps, schedules, handoffs, members and invitations, usage and bills, e.g. what employees do I have, pause the recap bot, how did last Friday go. Not for running one now (run-ai-employee), a task's output, approval or logs (monitor-and-review-ai-employee-work), or creating one (hire-ai-employee). Load operate-ai-employees first."
 metadata:
-  version: "2026.12.13-a72f20e"
+  version: "2026.12.13-03c1571"
 ---
 
 # Manage AI Employees
@@ -65,9 +65,10 @@ The assistant holds each change for a check (the chat's `held_change`): read it,
 dozaldevs list-app-connections
 dozaldevs list-integrations
 dozaldevs list-integrations-needing-attention
+dozaldevs list-connect-way-needs
 ```
 
-In order: the connected apps (Gmail, Jira, Google Sheets and more, each with its id and health), the connections made through DozalDevs' own integrations (Slack, GitHub, website sign-ins), and what needs fixing. For "is Gmail connected?", read `list-app-connections`; `list-integrations` can miss it.
+In order: the connected apps (Gmail, Jira and more, each with id and health), the connections through DozalDevs' own integrations (Slack, GitHub, website sign-ins), and what needs fixing. For "is Gmail connected?", read `list-app-connections`; `list-integrations` can miss it.
 
 Connecting is two steps; the second is a person's. Start it (returns a `url`); the human opens it and approves. Then run `list-app-connections` (or `list-integrations` for Slack and GitHub) to see it connected. Don't claim it worked before you've seen that.
 

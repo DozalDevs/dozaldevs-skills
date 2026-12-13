@@ -1,9 +1,14 @@
 {
-  "skills_version": "2026.12.13-a72f20e",
+  "skills_version": "2026.12.13-03c1571",
   "cli_version": "0.6.7",
-  "source_commit": "a72f20ecedb8ba63ebe8d6db5c6d16868a1f78d6",
-  "content_hash": "82f4cdcc068107f66cb135a157f9c6281d3ab0d5c516b72493e0c41631b938bf",
+  "source_commit": "03c1571c6ed5608c4701c2e5aae699004f8311b7",
+  "content_hash": "0b20f5a89e6384bf48c558e236186b2583b249f057fb6d8803fa465bfda1d0ac",
   "history": [
+    {
+      "version": "2026.12.13-03c1571",
+      "date": "2026-12-13",
+      "changes": "Suggest the way to connect an app that your Dozals need"
+    },
     {
       "version": "2026.12.13-a72f20e",
       "date": "2026-12-13",
