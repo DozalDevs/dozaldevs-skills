@@ -1,9 +1,14 @@
 {
-  "skills_version": "2026.12.14-e13d437",
+  "skills_version": "2026.12.14-d6c9ebc",
   "cli_version": "0.6.7",
-  "source_commit": "e13d437a508941ed90d0378587e0147f1ecb8783",
-  "content_hash": "f7e2f4c26bb59c5e29e92eabdc7aefd9d8f5d51656ed2b422113dee4204daab0",
+  "source_commit": "d6c9ebc289412003b6deb3930ced7000d3eaea8b",
+  "content_hash": "178e910e6f05827e47c6864776f3a58a95ec5dd9947fe836f52910eecbbafc71",
   "history": [
+    {
+      "version": "2026.12.14-d6c9ebc",
+      "date": "2026-12-14",
+      "changes": "Preview which replies a Dozal could send on its own"
+    },
     {
       "version": "2026.12.14-e13d437",
       "date": "2026-12-14",
