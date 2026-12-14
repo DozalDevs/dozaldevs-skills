@@ -1,9 +1,14 @@
 {
-  "skills_version": "2026.12.14-d6c9ebc",
+  "skills_version": "2026.12.14-3d14620",
   "cli_version": "0.6.7",
-  "source_commit": "d6c9ebc289412003b6deb3930ced7000d3eaea8b",
-  "content_hash": "178e910e6f05827e47c6864776f3a58a95ec5dd9947fe836f52910eecbbafc71",
+  "source_commit": "3d146207a5a504764ad84eec2cf921a7cfbe80d9",
+  "content_hash": "38c37fe7b3072eb410285ce87623641a2b2c06e60cbf1725ce2dc9ed44e787d3",
   "history": [
+    {
+      "version": "2026.12.14-3d14620",
+      "date": "2026-12-14",
+      "changes": "Choose which account of an app each Dozal uses, from the API, CLI and assistant"
+    },
     {
       "version": "2026.12.14-d6c9ebc",
       "date": "2026-12-14",

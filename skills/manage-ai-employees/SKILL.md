@@ -2,7 +2,7 @@
 name: manage-ai-employees
 description: "Use when a human wants to see, list, pause, reactivate, rename or inspect their existing AI employees (config, status active/paused/draft), or manage connected apps, schedules, handoffs, members and invitations, usage and bills, e.g. what employees do I have, pause the recap bot, how did last Friday go. Not for running one now (run-ai-employee), a task's output, approval or logs (monitor-and-review-ai-employee-work), or creating one (hire-ai-employee). Load operate-ai-employees first."
 metadata:
-  version: "2026.12.14-d6c9ebc"
+  version: "2026.12.14-3d14620"
 ---
 
 # Manage AI Employees
@@ -11,7 +11,7 @@ This lists and manages the human's existing AI employees and the account around 
 
 > Prerequisite: load `operate-ai-employees` first. It sets up the `dozaldevs` CLI and the key, and explains levels, paging and errors.
 
-The CLI fills in the organization. For a command's arguments and body, run `dozaldevs <command> --help`. Error codes and concepts: `../operate-ai-employees/references/customer-api.md`. Answers are short; `--detailed` gives every field (a Dozal's `execution_steps`, for one). `--detailed` needs dozaldevs 0.5.0 or newer (an older CLI reads the flag as needing a value).
+The CLI fills in the organization. For a command's arguments and body, run `dozaldevs <command> --help`. Error codes and concepts: `../operate-ai-employees/references/customer-api.md`. Answers are short; `--detailed` (dozaldevs 0.5.0 or newer; older CLIs misread it) gives every field (a Dozal's `execution_steps`, for one).
 
 ## List employees
 
@@ -78,6 +78,8 @@ dozaldevs start-slack-install
 dozaldevs start-github-install
 ```
 
+Two accounts of one app: `list-dozal-app-accounts "$DOZAL"` shows which each Dozal uses; `choose-dozal-app-account "$DOZAL" --data app="$APP" --data account="$KEY"` picks one (`account:=null`: the first).
+
 GitHub's "link an installation that already exists" is a person's job (`403 PERSON_ONLY`). Confirm before disconnecting anything: employees that use it stop working. Failed sign-in's page: `references/sign-in-evidence.md`. Docs: `references/documents.md`. Forwarding (`get-email-forwarding`, `set-email-forwarding`): `references/forwarding.md`.
 
 
@@ -88,7 +90,7 @@ dozaldevs list-schedules
 dozaldevs get-dozal-schedule "$DOZAL"
 ```
 
-Scheduled employees with their next run, and one employee's next and last run. Change timing as above. `run-schedule-now` (it takes the employee's `$SLUG`) starts the next run now, and `resume-dozal-schedule` switches one back on after repeated failures paused it. Find why first (`monitor-and-review-ai-employee-work`).
+Scheduled employees with their next run, and one employee's next and last run. `run-schedule-now` (it takes the employee's `$SLUG`) starts the next run now, and `resume-dozal-schedule` switches one back on after repeated failures paused it. Find why first (`monitor-and-review-ai-employee-work`).
 
 ```sh
 dozaldevs run-schedule-now "$SLUG"
@@ -123,7 +125,7 @@ dozaldevs revoke-invitation "$INVITATION"
 
 ## Usage and bills
 
-Read only. `get-cost` shows what the organization was charged over a date range (`--from ... --to ...`), `list-run-costs` the runs with what each cost, `get-run-cost` one run, `get-billing` the balance and status. Report figures as given. Paying, buying credits, billing accounts and moving the organization between accounts are a person's (`PERSON_ONLY` or `API_KEY_NOT_ALLOWED`).
+Read only. `get-cost` shows what the organization was charged over a date range (`--from ... --to ...`), `list-run-costs` the runs with what each cost, `get-run-cost` one run, `get-billing` the balance and status. Paying, buying credits, billing accounts and moving the organization between accounts are a person's (`PERSON_ONLY` or `API_KEY_NOT_ALLOWED`).
 
 ```sh
 dozaldevs get-cost --from "$FROM" --to "$TO"
@@ -150,7 +152,7 @@ dozaldevs delete-dozal "$DOZAL"
 
 ## Saved setups
 
-`save-org-snapshot` stores the organization's employees, departments, handoffs, rules and knowledge under a `label` as the next version. Sites, connections, secrets, channels, members, keys, templates and billing are not saved and never touched. Needs **Admin**.
+`save-org-snapshot` stores the organization's employees, departments, handoffs, rules and knowledge under a `label` as the next version. Needs **Admin**.
 
 ```sh
 dozaldevs save-org-snapshot --data label="$LABEL"
