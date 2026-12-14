@@ -1,9 +1,14 @@
 {
-  "skills_version": "2026.12.13-1f59d87",
+  "skills_version": "2026.12.14-e13d437",
   "cli_version": "0.6.7",
-  "source_commit": "1f59d877b25769c2110f31ae1e4c6366002bd86d",
-  "content_hash": "117b79d5de0c22560b003f51220a53f9c5e714164a2a7c6fc62c3a4142505690",
+  "source_commit": "e13d437a508941ed90d0378587e0147f1ecb8783",
+  "content_hash": "f7e2f4c26bb59c5e29e92eabdc7aefd9d8f5d51656ed2b422113dee4204daab0",
   "history": [
+    {
+      "version": "2026.12.14-e13d437",
+      "date": "2026-12-14",
+      "changes": "First chat: search Google when the first message already names the business"
+    },
     {
       "version": "2026.12.13-1f59d87",
       "date": "2026-12-13",
