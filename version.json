@@ -1,9 +1,14 @@
 {
-  "skills_version": "2026.12.15-ef5bfc5",
+  "skills_version": "2026.12.15-ef5915e",
   "cli_version": "0.6.7",
-  "source_commit": "ef5bfc5b9ac23e978127c6e6ebdb2336ab7bda42",
-  "content_hash": "769c7a530f4af81ae86d3cf27a89ea9f54fa693e32d117ca41d1f1c75b1a63cd",
+  "source_commit": "ef5915ec311d86edca0e24be9f5790311955f6d2",
+  "content_hash": "9c9936e09283669dbe3e1463407ddbef70b257767b002d984fa4021d54a3a0b6",
   "history": [
+    {
+      "version": "2026.12.15-ef5915e",
+      "date": "2026-12-15",
+      "changes": "Show what each schedule choice costs a day and a month before it is picked"
+    },
     {
       "version": "2026.12.15-ef5bfc5",
       "date": "2026-12-15",

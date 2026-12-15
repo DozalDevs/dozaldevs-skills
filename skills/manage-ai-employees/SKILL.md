@@ -2,7 +2,7 @@
 name: manage-ai-employees
 description: "Use when a human wants to see, list, pause, reactivate, rename or inspect their existing AI employees (config, status active/paused/draft), or manage connected apps, schedules, handoffs, members and invitations, usage and bills, e.g. what employees do I have, pause the recap bot, how did last Friday go. Not for running one now (run-ai-employee), a task's output, approval or logs (monitor-and-review-ai-employee-work), or creating one (hire-ai-employee). Load operate-ai-employees first."
 metadata:
-  version: "2026.12.15-ef5bfc5"
+  version: "2026.12.15-ef5915e"
 ---
 
 # Manage AI Employees
@@ -90,14 +90,14 @@ dozaldevs list-schedules
 dozaldevs get-dozal-schedule "$DOZAL"
 ```
 
-Scheduled employees with their next run, and one employee's next and last run. `run-schedule-now` (it takes the employee's `$SLUG`) starts the next run now, and `resume-dozal-schedule` switches one back on after repeated failures paused it. Find why first (`monitor-and-review-ai-employee-work`).
+Scheduled employees with their next run, and one employee's next and last run. `run-schedule-now` (takes `$SLUG`) starts the next run now; `resume-dozal-schedule` switches one back on after repeated failures paused it. First find why (`monitor-and-review-ai-employee-work`).
 
 ```sh
 dozaldevs run-schedule-now "$SLUG"
 dozaldevs resume-dozal-schedule "$DOZAL"
 ```
 
-`get-dozal-schedule` also answers `schedule_estimate`. Over 24 runs a day needs the human's yes; an employee can start from a Slack tag. See `references/schedule-estimate-and-slack-start.md`.
+`get-dozal-schedule` answers `schedule_estimate`; `estimate-dozal-schedules` prices schedules unsaved, to show each cost first. Over 24 a day needs a yes. Slack tags: `references/schedule-estimate-and-slack-start.md`.
 
 ## Handoffs
 
@@ -162,5 +162,5 @@ dozaldevs apply-latest-org-snapshot --data label="$LABEL"
 dozaldevs get-org-snapshot-apply "$APPLY"
 ```
 
-Also `get-org-snapshot`, `delete-org-snapshot`, `apply-org-snapshot` (by id). Applying cancels every open run and deletes employees not in the saved setup: preview first (read-only), then confirm the deletes with the human. It answers `202` with an `apply_id`; poll `get-org-snapshot-apply` until `status` isn't `running`. Outcomes, errors, warm-up, preserved employees, pending rules: `references/org-snapshots.md`. Org access and agent boxes: `references/agent-boxes.md`.
+Also `get-org-snapshot`, `delete-org-snapshot`, `apply-org-snapshot` (by id). Applying cancels every open run and deletes employees not in the saved setup: preview first, then confirm the deletes with the human. It answers `202` with an `apply_id`; poll `get-org-snapshot-apply` until `status` isn't `running`. Outcomes, errors, warm-up, kept employees, pending rules: `references/org-snapshots.md`. Org access and agent boxes: `references/agent-boxes.md`.
 
