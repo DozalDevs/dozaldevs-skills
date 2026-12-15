@@ -1,9 +1,14 @@
 {
-  "skills_version": "2026.12.15-e494fb7",
+  "skills_version": "2026.12.15-ae9202c",
   "cli_version": "0.6.7",
-  "source_commit": "e494fb7027331d106eda31e737061cb3240171a8",
-  "content_hash": "2cf0d7ef62ef2d059f089cc110822f6ab813ebbc5cacca1011c0972b5bfbd6fc",
+  "source_commit": "ae9202c4115581f0d4f7813714ba9182000d8617",
+  "content_hash": "09b53c3b0b223bc98774b98af1624520e6cc349478b678b1d53953bbb91886f8",
   "history": [
+    {
+      "version": "2026.12.15-ae9202c",
+      "date": "2026-12-15",
+      "changes": "Publishing a website draft keeps changes the live site got another way"
+    },
     {
       "version": "2026.12.15-e494fb7",
       "date": "2026-12-15",
