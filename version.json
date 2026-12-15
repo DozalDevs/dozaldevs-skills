@@ -1,9 +1,14 @@
 {
-  "skills_version": "2026.12.14-3d14620",
+  "skills_version": "2026.12.15-ef5bfc5",
   "cli_version": "0.6.7",
-  "source_commit": "3d146207a5a504764ad84eec2cf921a7cfbe80d9",
-  "content_hash": "38c37fe7b3072eb410285ce87623641a2b2c06e60cbf1725ce2dc9ed44e787d3",
+  "source_commit": "ef5bfc5b9ac23e978127c6e6ebdb2336ab7bda42",
+  "content_hash": "769c7a530f4af81ae86d3cf27a89ea9f54fa693e32d117ca41d1f1c75b1a63cd",
   "history": [
+    {
+      "version": "2026.12.15-ef5bfc5",
+      "date": "2026-12-15",
+      "changes": "Ask saves a plain 'document' to the organization's Documents page"
+    },
     {
       "version": "2026.12.14-3d14620",
       "date": "2026-12-14",
