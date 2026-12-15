@@ -1,9 +1,14 @@
 {
-  "skills_version": "2026.12.15-ae9202c",
+  "skills_version": "2026.12.15-63737cf",
   "cli_version": "0.6.7",
-  "source_commit": "ae9202c4115581f0d4f7813714ba9182000d8617",
-  "content_hash": "09b53c3b0b223bc98774b98af1624520e6cc349478b678b1d53953bbb91886f8",
+  "source_commit": "63737cf08f8405e62695f8a0d4f6fe2c8120cb42",
+  "content_hash": "7bf7ad484df3aa4cd9899ff6767e0e31038c7ca1b8943b2630b7f698f5a4f6b4",
   "history": [
+    {
+      "version": "2026.12.15-63737cf",
+      "date": "2026-12-15",
+      "changes": "After a publish clash, the website draft starts over from the live site"
+    },
     {
       "version": "2026.12.15-ae9202c",
       "date": "2026-12-15",
