@@ -515,8 +515,8 @@ The menu (left side on a computer, the bottom bar's More on a phone): **Activity
 
 - Address: `/dashboard/accept-invite`
 - Opened from: **Home** (`/dashboard`), by choosing an item there
-- Words on it (English): "Accept invitation", "Accept your invitation", "At least 8 characters", "Confirm password", "Decline invitation", "DozalDevs logo", "Go to sign in", "Invitation declined", "Invitation no longer available", "Invitation not found", "Password", "Repeat your password", "Your first name", "accept this invitation"
-- Words on it (Spanish): "Acepta tu invitación", "Aceptar invitación", "Al menos 8 caracteres", "Confirmar contraseña", "Contraseña", "Invitación no encontrada", "Invitación rechazada", "Ir a iniciar sesión", "La invitación ya no está disponible", "Logotipo de DozalDevs", "Rechazar invitación", "Repite tu contraseña", "Tu nombre", "aceptar esta invitación"
+- Words on it (English): "Accept invitation", "Accept your invitation", "At least 8 characters", "Confirm password", "Decline invitation", "DozalDevs logo", "Go to sign in", "Invitation declined", "Invitation no longer available", "Invitation not found", "Password", "Repeat your password", "Sign out and continue", "This invitation is for another email", "Your first name", "accept this invitation"
+- Words on it (Spanish): "Acepta tu invitación", "Aceptar invitación", "Al menos 8 caracteres", "Cerrar sesión y continuar", "Confirmar contraseña", "Contraseña", "Esta invitación es para otro correo", "Invitación no encontrada", "Invitación rechazada", "Ir a iniciar sesión", "La invitación ya no está disponible", "Logotipo de DozalDevs", "Rechazar invitación", "Repite tu contraseña", "Tu nombre", "aceptar esta invitación"
 
 ### Connect your AI assistant to DozalDevs
 
