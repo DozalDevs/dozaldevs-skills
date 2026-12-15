@@ -1,9 +1,14 @@
 {
-  "skills_version": "2026.12.15-7eddfc0",
+  "skills_version": "2026.12.15-b0b75bb",
   "cli_version": "0.6.7",
-  "source_commit": "7eddfc07829abb1c370422fadb915e78db0564e5",
-  "content_hash": "2728f0fb240a125270d5e1eb95de170059bb85fd461bca10e36f7e828f565ccf",
+  "source_commit": "b0b75bb64242c3311f9ff522f6899461710e335c",
+  "content_hash": "d6c048f0bae95889ca2468a3455905d2531881814354e884d951238f59e85930",
   "history": [
+    {
+      "version": "2026.12.15-b0b75bb",
+      "date": "2026-12-15",
+      "changes": "Publish a website's chat draft onto main and build it"
+    },
     {
       "version": "2026.12.15-7eddfc0",
       "date": "2026-12-15",
