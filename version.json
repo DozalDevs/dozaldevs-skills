@@ -1,9 +1,14 @@
 {
-  "skills_version": "2026.12.16-2cb5d26",
-  "cli_version": "0.6.7",
-  "source_commit": "2cb5d2674a5f4ec8756294468c388bbf194527ba",
-  "content_hash": "ddb8077cd334da23f985d8eee8109e492092abb36e54e6a6393455360550c4d1",
+  "skills_version": "2026.12.16-11b7e52",
+  "cli_version": "0.6.8",
+  "source_commit": "11b7e5216a4eac9fbef33a65e5826dcf8b03f2f8",
+  "content_hash": "0424ef995e62c001a4372087caefd0b01d28aa9768187b642e5ff71b99ed83b5",
   "history": [
+    {
+      "version": "2026.12.16-11b7e52",
+      "date": "2026-12-16",
+      "changes": "Connected apps lists each linked GitHub account and disconnects one at a time"
+    },
     {
       "version": "2026.12.16-2cb5d26",
       "date": "2026-12-16",

@@ -40,7 +40,7 @@ A command a job does not list yet is still callable: `dozaldevs help` lists them
 | Read what runs cost and the bill | `manage-ai-employees` | SKILL.md, "Usage and bills" | `get-billing` `get-cost` `get-run-cost` `list-run-costs` |
 | Read, resume and run a Dozal's schedule | `manage-ai-employees` | SKILL.md, "Schedules" | `estimate-dozal-schedules` `get-dozal-schedule` `list-schedules` `resume-dozal-schedule` `run-schedule-now` |
 | Give a Dozal the tools of an app its steps need | `manage-ai-employees` | references/app-access.md, "Giving an employee an app it needs" | `give-dozal-app-access` |
-| Connect Slack, GitHub and other apps | `manage-ai-employees` | SKILL.md, "Connections" | `list-connect-way-needs` `list-integrations` `list-integrations-needing-attention` `start-app-connection` `start-github-install` `start-slack-install` |
+| Connect Slack, GitHub and other apps | `manage-ai-employees` | SKILL.md, "Connections" | `disconnect-github-account` `list-connect-way-needs` `list-integrations` `list-integrations-needing-attention` `start-app-connection` `start-github-install` `start-slack-install` |
 | Choose which of several accounts of one app a Dozal uses | `manage-ai-employees` | SKILL.md, "Connections" | `choose-dozal-app-account` `list-dozal-app-accounts` |
 | Forward business email to a Dozal when the mailbox can't be connected | `manage-ai-employees` | SKILL.md, "Connections" | `get-email-forwarding` `set-email-forwarding` |
 | Look up the person's business on Google to fill in its details | `hire-ai-employee` | SKILL.md, "How the chat works" | `search-google-business` |

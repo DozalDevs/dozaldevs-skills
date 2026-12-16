@@ -2,7 +2,7 @@
 name: manage-ai-employees
 description: "Use when a human wants to see, list, pause, reactivate, rename or inspect their existing AI employees (config, status active/paused/draft), or manage connected apps, schedules, handoffs, members and invitations, usage and bills, e.g. what employees do I have, pause the recap bot, how did last Friday go. Not for running one now (run-ai-employee), a task's output, approval or logs (monitor-and-review-ai-employee-work), or creating one (hire-ai-employee). Load operate-ai-employees first."
 metadata:
-  version: "2026.12.16-2cb5d26"
+  version: "2026.12.16-11b7e52"
 ---
 
 # Manage AI Employees
@@ -80,8 +80,7 @@ dozaldevs start-github-install
 
 Two accounts of one app: `list-dozal-app-accounts "$DOZAL"` shows which each Dozal uses; `choose-dozal-app-account "$DOZAL" --data app="$APP" --data account="$KEY"` picks one (`account:=null`: the first).
 
-GitHub's "link an installation that already exists" is a person's job (`403 PERSON_ONLY`). Confirm before disconnecting anything: employees that use it stop working. Failed sign-in's page: `references/sign-in-evidence.md`. Docs: `references/documents.md`. Forwarding (`get-email-forwarding`, `set-email-forwarding`): `references/forwarding.md`.
-
+One of several GitHub accounts (`disconnect-github-account`), linking: `references/github.md`. Confirm before disconnecting anything: employees that use it stop working. Failed sign-in's page: `references/sign-in-evidence.md`. Docs: `references/documents.md`. Forwarding (`get-email-forwarding`, `set-email-forwarding`): `references/forwarding.md`.
 
 ## Schedules
 
