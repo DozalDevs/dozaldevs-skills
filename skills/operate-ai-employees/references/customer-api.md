@@ -246,7 +246,7 @@ dozaldevs update-dozal "$DOZAL" --data base_version:="$VERSION" \
 - **Only the answer posts on its own.** Every other send or change the run makes through a connected app or the platform waits for the owner in the dashboard.
 - **A run that can't be started, or that ends failed, says so in the thread** in place of "On it…". If Discord itself can't be reached at that moment, the line can't be posted; the run and why it failed are still on the Dozal's page in the dashboard.
 
-`GET .../archetypes/:archetypeId/schedule` and the create and edit responses carry a `schedule_estimate`: runs per day and the price per day and per month (30 days). `POST /admin/tenants/:tenantId/schedule-estimates` prices several candidate schedules at once, saving nothing, so a person can see each choice's cost before picking. A schedule that runs more than 24 times a day needs a yes before it saves. Send `confirm_frequent_schedule: true` with the same request once a person has seen the estimate. Without it the answer is `422` `FREQUENT_SCHEDULE_NEEDS_CONFIRM` carrying the `schedule_estimate`. An edit that doesn't touch `trigger_sources` is never refused for this.
+`GET .../archetypes/:archetypeId/schedule` and the create and edit responses carry a `schedule_estimate`: runs per day and the price per day. A schedule that runs more than 24 times a day needs a yes before it saves. Send `confirm_frequent_schedule: true` with the same request once a person has seen the estimate. Without it the answer is `422` `FREQUENT_SCHEDULE_NEEDS_CONFIRM` carrying the `schedule_estimate`. An edit that doesn't touch `trigger_sources` is never refused for this.
 
 ## The run's logs
 

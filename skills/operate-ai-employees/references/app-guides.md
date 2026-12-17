@@ -9,7 +9,7 @@ One guide per app your AI can act in directly, with every action, what it does a
 - [DoorLoop (website sign-in)](apps/doorloop_web.md): 4 actions
 - [Gmail](apps/gmail.md): 5 actions
 - [GoHighLevel](apps/gohighlevel.md): 27 actions
-- [Google Calendar](apps/googlecalendar.md): 13 actions
+- [Google Calendar](apps/googlecalendar.md): 12 actions
 - [Google Docs](apps/googledocs.md): 10 actions
 - [Google Drive](apps/googledrive.md): 15 actions
 - [Google Sheets](apps/googlesheets.md): 10 actions

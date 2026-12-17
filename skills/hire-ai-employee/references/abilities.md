@@ -22,7 +22,7 @@ Each line says when a job needs the ability.
 - Jira search: When the job needs to search the issues of the connected Jira account and read their full details.
 - List actions: When the job needs to discover which actions a connected Composio app offers and read the inputs one action takes.
 - Call: When the job needs to call a customer-defined web endpoint by name, filling in its placeholders and optionally sending a body.
-- Create: When the job is to write something down for the organization to keep: a guide, notes, a procedure, a running list. It goes here unless another app is named.
+- Create: When the job is to write something down for the organization to keep: a guide, notes, a procedure.
 - Edit: When the job is to update something the organization keeps written down.
 - History: When the job needs to know how a page changed, or which version to go back to.
 - List: When the job needs to find which pages the organization keeps, or where a page sits.
