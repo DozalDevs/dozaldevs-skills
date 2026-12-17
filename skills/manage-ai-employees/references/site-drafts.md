@@ -24,4 +24,12 @@ dozaldevs redo-site-draft-change "$SITE"    # brings back the newest taken-back 
 
 Undo answers `409 NOTHING_TO_UNDO` and redo `409 NOTHING_TO_REDO` when there is nothing to move, and either one answers `409 DRAFT_BUSY` while another change to the same draft is still being made. Neither changes the website itself.
 
+Putting the draft on the live website is the person's own decision: publish only when they ask for it. It takes the chat that made the changes, and an owner or admin key:
+
+```sh
+dozaldevs publish-site-draft "$SITE" --data task_id="$TASK"   # { seq, kind: publish, head_sha, build_id, build_started }
+```
+
+It answers `409 NOTHING_TO_PUBLISH` when the live site already has every change, and `409 SITE_CHANGED_ELSEWHERE` when a file the draft changed was also changed on the live site another way since the draft started (changes to other files are kept, with the draft put on top). Then the live site is not changed, and the draft starts again from the live site: it keeps the draft's changes to every file that did not clash and drops the clashing ones. Tell the person which change was dropped and offer to make it again; publishing right after that puts the kept changes live. `build_started: false` means the draft is live but its build did not start; say so.
+
 A draft closes itself after a while with nobody looking at it, and always within a few hours. Close it yourself when you're done.

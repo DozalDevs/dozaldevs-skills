@@ -4,7 +4,7 @@
 
 ## What a schedule costs
 
-`get-dozal-schedule` also answers `schedule_estimate`: runs a day and what that costs a day, from the employee's own recent runs. Tell the human in plain words ("about 6 runs a day, around $1.20 a day").
+`get-dozal-schedule` also answers `schedule_estimate`: runs a day and what that costs a day and a month (30 days), from the employee's own recent runs. Tell the human in plain words ("about 6 runs a day, around $1.20 a day, around $36 a month"). To compare schedules before choosing one, `estimate-dozal-schedules` prices each candidate without saving anything.
 
 ## A schedule above 24 runs a day
 

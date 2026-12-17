@@ -38,16 +38,16 @@ A command a job does not list yet is still callable: `dozaldevs help` lists them
 | Name and follow a change your own AI proposed | `manage-ai-employees` | references/copying-code.md, "Following your suggestion" | `get-code-proposal` `list-code-proposals` `update-code-proposal` |
 | Remove a Dozal | `manage-ai-employees` | SKILL.md, "Removing an employee" | `delete-dozal` |
 | Read what runs cost and the bill | `manage-ai-employees` | SKILL.md, "Usage and bills" | `get-billing` `get-cost` `get-run-cost` `list-run-costs` |
-| Read, resume and run a Dozal's schedule | `manage-ai-employees` | SKILL.md, "Schedules" | `get-dozal-schedule` `list-schedules` `resume-dozal-schedule` `run-schedule-now` |
+| Read, resume and run a Dozal's schedule | `manage-ai-employees` | SKILL.md, "Schedules" | `estimate-dozal-schedules` `get-dozal-schedule` `list-schedules` `resume-dozal-schedule` `run-schedule-now` |
 | Give a Dozal the tools of an app its steps need | `manage-ai-employees` | references/app-access.md, "Giving an employee an app it needs" | `give-dozal-app-access` |
-| Connect Slack, GitHub and other apps | `manage-ai-employees` | SKILL.md, "Connections" | `list-connect-way-needs` `list-integrations` `list-integrations-needing-attention` `start-app-connection` `start-github-install` `start-slack-install` |
+| Connect Slack, GitHub and other apps | `manage-ai-employees` | SKILL.md, "Connections" | `disconnect-github-account` `list-connect-way-needs` `list-integrations` `list-integrations-needing-attention` `start-app-connection` `start-github-install` `start-slack-install` |
 | Choose which of several accounts of one app a Dozal uses | `manage-ai-employees` | SKILL.md, "Connections" | `choose-dozal-app-account` `list-dozal-app-accounts` |
 | Forward business email to a Dozal when the mailbox can't be connected | `manage-ai-employees` | SKILL.md, "Connections" | `get-email-forwarding` `set-email-forwarding` |
 | Look up the person's business on Google to fill in its details | `hire-ai-employee` | SKILL.md, "How the chat works" | `search-google-business` |
 | List members and invitations, and revoke an invitation | `manage-ai-employees` | SKILL.md, "Members and invitations" | `list-invitations` `list-members` `revoke-invitation` |
 | List the organization's custom roles and the record of role changes | `manage-ai-employees` | references/roles.md, "Custom roles and role changes" | `list-custom-roles` `list-role-changes` |
 | List recent runs | `manage-ai-employees` | SKILL.md, "Review recent runs" | `list-tasks` |
-| Open, read and close a website's live draft | `manage-ai-employees` | references/site-drafts.md, "Live drafts of a website" | `close-site-draft` `get-site-draft` `list-site-draft-changes` `open-site-draft` `redo-site-draft-change` `undo-site-draft-change` |
+| Open, read and close a website's live draft | `manage-ai-employees` | references/site-drafts.md, "Live drafts of a website" | `close-site-draft` `get-site-draft` `list-site-draft-changes` `open-site-draft` `publish-site-draft` `redo-site-draft-change` `undo-site-draft-change` |
 | Start, open and stop an agent box | `manage-ai-employees` | references/agent-boxes.md, "Agent boxes" | `create-agent-box-link` `get-agent-box` `get-agent-box-availability` `list-agent-boxes` `start-agent-box` `stop-agent-box` `stop-agent-boxes` |
 | Turn a Dozal's access to the organization's API on or off | `manage-ai-employees` | references/agent-boxes.md, "Organization access for a Dozal" | `set-dozal-org-access` |
 | Turn on or off whether a Dozal uses the organization's own AI address | `manage-ai-employees` | references/agent-boxes.md, "Organization access for a Dozal" | `set-dozal-own-ai` |
