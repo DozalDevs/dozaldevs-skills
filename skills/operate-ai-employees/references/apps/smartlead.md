@@ -58,3 +58,4 @@ Written for Dozals, so an action is named by its slug in lowercase with dashes (
 ### When it fails
 
 - A 401 means the saved key was rejected. Report it and stop.
+- A campaign-building step that can't confirm its change (settings, schedule, sequence, sending accounts) keeps checking for about 2 minutes, because Smartlead's reads lag its writes. Wait for it and don't run the same step again meanwhile. If it still fails after that wait, the failure is real, so report it.

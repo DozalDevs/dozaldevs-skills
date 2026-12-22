@@ -1,9 +1,14 @@
 {
-  "skills_version": "2026.12.17-ef93049",
+  "skills_version": "2026.12.22-08ca6aa",
   "cli_version": "0.6.9",
-  "source_commit": "ef93049bd574640f2e217045a6f9f336ffab4f27",
-  "content_hash": "8814463315c63283b040f2b14adb8a6794971324dfa0adb37b64b32b27a232ac",
+  "source_commit": "08ca6aa4c799fd4e74f7a0372b03323e550029c3",
+  "content_hash": "95d99427674bbcbebb34e892503699690a30a9c4fe7397814c66f7f0e8d9b0a9",
   "history": [
+    {
+      "version": "2026.12.22-08ca6aa",
+      "date": "2026-12-22",
+      "changes": "Make the Smartlead campaign tools wait out Smartlead's lagging read and compare tracking by the names it returns"
+    },
     {
       "version": "2026.12.17-ef93049",
       "date": "2026-12-17",
