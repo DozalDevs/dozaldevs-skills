@@ -1,9 +1,14 @@
 {
-  "skills_version": "2026.12.23-990fd06",
+  "skills_version": "2026.12.23-ac4d9fc",
   "cli_version": "0.6.10",
-  "source_commit": "990fd06f3c4c38d1daf732ffbbf83cd22871469e",
-  "content_hash": "8f0dcd5903f06da37e774ca3af18e4068416e59da6df7fe1f4f165775c9a80e1",
+  "source_commit": "ac4d9fcbf26592777d4ca92e8e432121d7c20b7a",
+  "content_hash": "36a67fec911cd4dcb62742967d7504c24e6fb45058177abee9a5bf1b9c85f597",
   "history": [
+    {
+      "version": "2026.12.23-ac4d9fc",
+      "date": "2026-12-23",
+      "changes": "A message that needs no reply is marked read and listed on Home"
+    },
     {
       "version": "2026.12.23-990fd06",
       "date": "2026-12-23",

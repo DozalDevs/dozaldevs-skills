@@ -2,7 +2,7 @@
 name: monitor-and-review-ai-employee-work
 description: "Use when a human asks whether an AI employee task is done, wants to see its output, or wants to approve or reject its work: is the recap ready, show me what it wrote, approve it, reject and shorten it, why did that run go wrong, show its logs, watch it live. Reads task status via phase_category, drives the approve/reject decision, and reads run logs, activity and live status. Load operate-ai-employees first for auth setup."
 metadata:
-  version: "2026.12.23-990fd06"
+  version: "2026.12.23-ac4d9fc"
 ---
 
 # Monitor & Review AI Employee Work
@@ -92,7 +92,7 @@ Say what the logs show, in plain words. They don't always explain a failure. If 
 
 ## Activity and live status
 
-- **Recent work:** how many runs, which Dozals ran or how they did over a period: one call with `count-tasks` (runs per Dozal and status) and `get-track-record` (how well they went: finished, went fine, approved, time saved). How often Dozals guess the person's answers, per kind: `get-question-match-rates`. `list-tasks` only for rows you will show, short form; never page a whole period with `--detailed`. For one run's work: `list-tasks` (add `--limit 10`), `list-deliverables --task_id "$TASK"` for one task's output, `list-recent-decisions` (recent decisions), and `list-silent-dozals` (Dozals that should have acted and didn't, with a reason):
+- **Recent work:** how many runs, which Dozals ran or how they did over a period: one call with `count-tasks` (runs per Dozal and status) and `get-track-record` (how well they went: finished, went fine, approved, time saved). Guessed answers: `get-question-match-rates`. `list-tasks` only for rows you will show, short form; never page a whole period with `--detailed`. For one run's work: `list-tasks` (add `--limit 10`), `list-deliverables --task_id "$TASK"` for one task's output, `list-recent-decisions`, `list-no-reply-messages` (messages needing no reply, and why), and `list-silent-dozals` (Dozals that should have acted and didn't, with a reason):
 
   ```sh
   dozaldevs count-tasks --since 2026-11-06T00:00:00Z
@@ -102,7 +102,7 @@ Say what the logs show, in plain words. They don't always explain a failure. If 
   dozaldevs list-silent-dozals
   ```
 
-  `list-deliverables` cuts each `content` at 1,000 characters; add `--detailed` for the full text before you show it to the human.
+  `list-deliverables` cuts each `content` at 1,000 characters; add `--detailed` for the full text before showing it.
 
 - **Waiting on a person:** what a task is waiting for approval on.
 
