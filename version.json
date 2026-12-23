@@ -1,9 +1,14 @@
 {
-  "skills_version": "2026.12.22-08ca6aa",
+  "skills_version": "2026.12.23-eee68dc",
   "cli_version": "0.6.9",
-  "source_commit": "08ca6aa4c799fd4e74f7a0372b03323e550029c3",
-  "content_hash": "95d99427674bbcbebb34e892503699690a30a9c4fe7397814c66f7f0e8d9b0a9",
+  "source_commit": "eee68dce5a8b643110f3aa5fb4c12164868347a5",
+  "content_hash": "2c43c9efd39ede83a4af48a69c0e2b1a451ce7457361e73c2c136ffe8ae32934",
   "history": [
+    {
+      "version": "2026.12.23-eee68dc",
+      "date": "2026-12-23",
+      "changes": "Calendar check can list start times next to the day's bookings first"
+    },
     {
       "version": "2026.12.22-08ca6aa",
       "date": "2026-12-22",
