@@ -6,6 +6,8 @@ The actions your AI can run on Hostfully through DozalDevs. They are the same to
 
 | Action                        | Reads or changes       | What it does                                                                                                                                                                                           |
 | ----------------------------- | ---------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| `FIND_BOOKINGS_BY_NAME`       | reads                  | Find the confirmed current and coming bookings with a given guest name and arrival day                                                                                                                 |
+| `FIND_BOOKINGS_BY_PHONE`      | reads                  | Find the confirmed current and coming bookings of the guest with a given phone number                                                                                                                  |
 | `FIND_IN_SENT_MESSAGES`       | reads                  | Tell, for each of several strings, whether any message the business side sent in a Hostfully reservation's conversation contains it, reading the whole conversation and showing none of it             |
 | `GET_CHECKOUTS`               | reads                  | Fetch the confirmed checkouts of a date: each row holds the reservation facts, the room and city read by the location config, and the same-day arrivals of its group (the help text lists every field) |
 | `GET_DOOR_CODE`               | reads                  | Fetch the door code for a Hostfully property from custom data fields                                                                                                                                   |
@@ -26,7 +28,7 @@ The actions your AI can run on Hostfully through DozalDevs. They are the same to
 
 ## Notes
 
-Written for Dozals, so an action is named by its slug in lowercase with dashes (`find-in-sent-messages` is `FIND_IN_SENT_MESSAGES`), and `--name` is the input `name`.
+Written for Dozals, so an action is named by its slug in lowercase with dashes (`find-bookings-by-name` is `FIND_BOOKINGS_BY_NAME`), and `--name` is the input `name`.
 
 ### Ids
 
@@ -46,6 +48,11 @@ Written for Dozals, so an action is named by its slug in lowercase with dashes (
 - `send-message` can't be undone. The guest gets it at once on their booking channel. Use it only in a delivery step, after the reply was approved.
 - Don't type a lead or thread id into `send-message` on a real run. The platform already knows which guest to answer and refuses a value you made up. If it refuses because it has no recipient, say so in your report.
 - Pass long or multi-line text with `--message-file`, not `--message`.
+
+### Finding a guest's own booking
+
+- `find-bookings-by-phone` takes a whole phone number with its country code and answers with that guest's confirmed current and coming bookings: home, dates and status. A booking whose number is kept without its country code, or that has none, isn't found.
+- `find-bookings-by-name` answers with the same fields for one guest name (first and family name) and one arrival day; both must fit. Many Hostfully bookings have no phone number, so this is the way to find those. On a phone call it tells the dates only.
 
 ### Prices
 

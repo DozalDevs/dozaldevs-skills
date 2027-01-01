@@ -26,6 +26,7 @@ A command a job does not list yet is still callable: `dozaldevs help` lists them
 | Make a chart, diagram or document into a picture, PDF or Word file | `operate-ai-employees` | references/customer-api.md, "Charts, diagrams and documents as pictures and files" | `download-assistant-chat-card` `make-card-file` `report-assistant-chat-card-render-failure` |
 | Share a page at a link anyone can open | `operate-ai-employees` | references/customer-api.md, "Sharing a page at a public link" | `get-page` `publish-page` `update-page` |
 | Change a Dozal's settings (such as the Slack tag that starts it) | `operate-ai-employees` | references/customer-api.md, "Starting a run from a Slack tag" | `update-dozal` |
+| See whether a change to a running Dozal is in use, waits for its safety check or was refused | `operate-ai-employees` | references/customer-api.md, "Saving a change to a running Dozal" | `update-dozal` `list-waiting-dozal-saves` `dismiss-refused-dozal-save` |
 | Start a Dozal when someone tags the DozalDevs bot in Discord | `operate-ai-employees` | references/customer-api.md, "Starting a run from a Discord tag" | `connect-discord-server` `get-discord-server` |
 | Check the held change, then hire from the chat or throw it away | `hire-ai-employee` | SKILL.md, "Hiring the Dozal" | `discard-hiring-chat` `get-wait-dozal-change` `hire-from-hiring-chat` `submit-wait-decisions` |
 | List the abilities a Dozal can have | `hire-ai-employee` | SKILL.md, "What a Dozal can do" | `list-dozal-abilities` |
@@ -33,11 +34,12 @@ A command a job does not list yet is still callable: `dozaldevs help` lists them
 | Run a Dozal (dry run first) | `run-ai-employee` | SKILL.md, "Check first with a dry run" | `run-dozal` |
 | Send news to a run that is still going | `run-ai-employee` | SKILL.md, "Send news to a run that is still going" | `send-task-message` |
 | Save, preview and apply an organization's setup | `manage-ai-employees` | SKILL.md, "Saved setups" | `apply-latest-org-snapshot` `apply-org-snapshot` `delete-org-snapshot` `get-org-snapshot` `get-org-snapshot-apply` `list-org-snapshots` `preview-org-snapshot-apply` `save-org-snapshot` |
+| Publish the setup folder an organization's Dozals get on their machines | `manage-ai-employees` | SKILL.md, "Setup bundle" | `create-setup-bundle-upload` `publish-setup-bundle` |
 | Hand one Dozal's work to another | `manage-ai-employees` | SKILL.md, "Handoffs" | `create-handoff` `delete-handoff` `get-handoff-graph` `list-dozal-handoffs` `update-handoff` |
 | Copy a Dozal's code to this computer with git | `manage-ai-employees` | references/copying-code.md, "Copying a Dozal's code" | `create-code-access` |
 | Name and follow a change your own AI proposed | `manage-ai-employees` | references/copying-code.md, "Following your suggestion" | `get-code-proposal` `list-code-proposals` `update-code-proposal` |
 | Remove a Dozal | `manage-ai-employees` | SKILL.md, "Removing an employee" | `delete-dozal` |
-| Read what runs cost and the bill | `manage-ai-employees` | SKILL.md, "Usage and bills" | `get-billing` `get-cost` `get-run-cost` `list-run-costs` |
+| Read what runs cost and the bill | `manage-ai-employees` | SKILL.md, "Usage and bills" | `get-billing` `get-cost` `get-run-cost` `list-run-costs` `list-job-costs` |
 | Read, resume and run a Dozal's schedule | `manage-ai-employees` | SKILL.md, "Schedules" | `estimate-dozal-schedules` `get-dozal-schedule` `list-schedules` `resume-dozal-schedule` `run-schedule-now` |
 | Give a Dozal the tools of an app its steps need | `manage-ai-employees` | references/app-access.md, "Giving an employee an app it needs" | `give-dozal-app-access` |
 | Connect Slack, GitHub and other apps | `manage-ai-employees` | SKILL.md, "Connections" | `disconnect-github-account` `list-connect-way-needs` `list-integrations` `list-integrations-needing-attention` `start-app-connection` `start-github-install` `start-slack-install` |

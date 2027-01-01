@@ -291,11 +291,11 @@ The two calls that return a chat don't have the same shape, and that trips peopl
 
 ```json
 {
-  "id": "6f1c0f0e-5b0e-4a3c-9d57-0d3b2c1a9e11",
+  "id": "fa4e0f0e-5b0e-4a3c-9d57-0d3b2c1a9e11",
   "kind": "create",
   "status": "open",
   "closed_reason": null,
-  "archetype_id": "b2d5a4c8-3f1e-4c0a-8a55-2f7d9e6b1c33",
+  "archetype_id": "fa4ea4c8-3f1e-4c0a-8a55-2f7d9e6b1c33",
   "turn_seq": 2,
   "turn_in_progress": false,
   "messages": [],
@@ -311,7 +311,7 @@ The two calls that return a chat don't have the same shape, and that trips peopl
 {
   "created": true,
   "conversation": {
-    "id": "6f1c0f0e-5b0e-4a3c-9d57-0d3b2c1a9e11",
+    "id": "fa4e0f0e-5b0e-4a3c-9d57-0d3b2c1a9e11",
     "kind": "create",
     "turn_seq": 0,
     "turn_in_progress": false,
@@ -326,6 +326,20 @@ The two calls that return a chat don't have the same shape, and that trips peopl
 Both examples are trimmed. The real chat also has `last_event_seq`, `summary`, `context_full`, `approval_off_confirmed`, `sites_needing_sign_in`, `recording` and `saved_dozal`, and the spec lists them all. `POST .../restart` answers `201` with `{ "conversation": { ... } }` and no `created`. The chat's `archetype_id` is the id of the Dozal being drafted or edited, so after a hire it's the id of the new Dozal.
 
 Other chat calls: `.../stop` ends a reply that's still running, `.../discard` throws the chat away, and `.../restart` closes it and opens a fresh one on the same Dozal with the draft carried over. A message sent while a reply is still running is refused with `TURN_IN_PROGRESS`, and one sent to a closed chat with `CONVERSATION_CLOSED`.
+
+## Saving a change to a running Dozal
+
+`update-dozal` answers `200` when the change is in use, and `202` when it is not in use yet. New instructions, tools or approval settings of a running Dozal get a safety check first: does the Dozal send anything before a person has approved the work? The check runs after the answer, and until it has passed the Dozal keeps working with the version it has.
+
+- **Read `safety_check` in the answer.** With `held: true` the change waits, and `check_id` names it. `part_in_use: true` means that the part that stops or limits the Dozal took effect at once and only the rest waits.
+- **Ask what became of it.** `list-waiting-dozal-saves` lists the changes that still wait and the refused ones nobody has closed. `waiting` is being checked, `check_failed` means that the check gave no answer and is tried again by itself, `refused` comes with the reason and the text that was sent. A change that is no longer listed is in use, was replaced by a later change to the same parts, or was refused and somebody closed the message: read the Dozal before you say that it is in use.
+- **Don't send the same change again while it waits.** Several changes are kept in order, and of two to the same part the later one wins.
+- **After a refusal**, change the text and save again. `dismiss-refused-dozal-save` closes the message on the Dozal's page for everybody.
+- **Pausing, switching off, asking first, and taking a tool, an app or a schedule away never wait.**
+
+```sh
+dozaldevs list-waiting-dozal-saves "$DOZAL"
+```
 
 ## Handoffs
 

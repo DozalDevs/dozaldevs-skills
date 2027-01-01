@@ -2,12 +2,10 @@
 name: manage-ai-employees
 description: "Use when a human wants to see, list, pause, reactivate, rename or inspect their existing AI employees (config, status active/paused/draft), or manage connected apps, schedules, handoffs, members and invitations, usage and bills, e.g. what employees do I have, pause the recap bot, how did last Friday go. Not for running one now (run-ai-employee), a task's output, approval or logs (monitor-and-review-ai-employee-work), or creating one (hire-ai-employee). Load operate-ai-employees first."
 metadata:
-  version: "2026.12.26-ce0045b"
+  version: "2027.01.01-12f8051"
 ---
 
 # Manage AI Employees
-
-This lists and manages the human's existing AI employees and the account around them.
 
 > Prerequisite: load `operate-ai-employees` first. It sets up the `dozaldevs` CLI and the key, and explains levels, paging and errors.
 
@@ -26,7 +24,7 @@ The answer is `{ "items": [...], "page": { "next_cursor", "limit", "has_more" } 
 - `status`: `active` (live), `paused` (was live, temporarily off), `draft` (saved, never activated), `superseded` (replaced).
 - `identity`, `overview`: what it is, in plain language.
 
-Present a friendly roster, not JSON.
+Show a roster, not JSON.
 
 ## Pause, reactivate, rename, edit
 
@@ -64,11 +62,12 @@ The assistant holds each change for a check (the chat's `held_change`): read it,
 ```sh
 dozaldevs list-app-connections
 dozaldevs list-integrations
+dozaldevs list-browser-sign-ins
 dozaldevs list-integrations-needing-attention
 dozaldevs list-connect-way-needs
 ```
 
-In order: the connected apps (Gmail, Jira and more, each with id and health), the connections through DozalDevs' own integrations (Slack, GitHub, website sign-ins), and what needs fixing. For "is Gmail connected?", read `list-app-connections`; `list-integrations` can miss it.
+In order: connected apps (each with id and health), DozalDevs' own integrations (Slack, GitHub), website sign-ins, what needs fixing. A website can be connected with no app, so read the first three before saying something isn't.
 
 Connecting is two steps; the second is a person's. Start it (returns a `url`); the human opens it and approves. Then run `list-app-connections` (or `list-integrations` for Slack and GitHub) to see it connected. Don't claim it worked before you've seen that.
 
@@ -89,7 +88,7 @@ dozaldevs list-schedules
 dozaldevs get-dozal-schedule "$DOZAL"
 ```
 
-Scheduled employees with their next run, and one employee's next and last run. `run-schedule-now` (takes `$SLUG`) starts the next run now; `resume-dozal-schedule` switches one back on after repeated failures paused it. First find why (`monitor-and-review-ai-employee-work`).
+`run-schedule-now` (takes `$SLUG`) starts the next run now; `resume-dozal-schedule` switches one back on after repeated failures paused it. First find why (`monitor-and-review-ai-employee-work`).
 
 ```sh
 dozaldevs run-schedule-now "$SLUG"
@@ -100,7 +99,7 @@ dozaldevs resume-dozal-schedule "$DOZAL"
 
 ## Handoffs
 
-A handoff makes one employee start another when it finishes. `get-handoff-graph` shows the whole workflow, `list-dozal-handoffs` one employee's. Say plainly which employee starts which.
+A handoff makes one employee start another when it finishes. `get-handoff-graph` shows the whole workflow, `list-dozal-handoffs` one employee's. Say which starts which.
 
 ```sh
 dozaldevs get-handoff-graph
@@ -110,8 +109,6 @@ dozaldevs update-handoff "$HANDOFF" --data status=inactive
 dozaldevs delete-handoff "$HANDOFF"
 ```
 
-`update-handoff` turns one `active` or `inactive`; `delete-handoff` removes it.
-
 ## Members and invitations
 
 ```sh
@@ -120,11 +117,11 @@ dozaldevs list-invitations
 dozaldevs revoke-invitation "$INVITATION"
 ```
 
-`revoke-invitation` cancels a pending one; a key can't invite anyone or change or remove a member (`403 API_KEY_NOT_ALLOWED`): tell the human to do that in the dashboard.
+A key can't invite, change or remove a member (`403 API_KEY_NOT_ALLOWED`): a human does that in the dashboard.
 
 ## Usage and bills
 
-Read only. `get-cost` shows what the organization was charged over a date range (`--from ... --to ...`), `list-run-costs` the runs with what each cost, `get-run-cost` one run, `get-billing` the balance and status. Paying, buying credits, billing accounts and moving the organization between accounts are a person's (`PERSON_ONLY` or `API_KEY_NOT_ALLOWED`).
+Read only. `get-cost` shows what the organization was charged over a date range (`--from ... --to ...`), `list-run-costs` the runs with what each cost, `get-run-cost` one run, `list-job-costs` runs by job (`--month`), `get-billing` the balance and status. Paying, credits and billing accounts are a person's (`PERSON_ONLY` or `API_KEY_NOT_ALLOWED`).
 
 ```sh
 dozaldevs get-cost --from "$FROM" --to "$TO"
@@ -139,7 +136,7 @@ dozaldevs get-billing
 dozaldevs list-tasks --limit 10
 ```
 
-Same `items` and `page` envelope. For a run's output or logs, use `monitor-and-review-ai-employee-work` with its `id`.
+For a run's output or logs, use `monitor-and-review-ai-employee-work` with its `id`.
 
 ## Removing an employee
 
@@ -149,9 +146,25 @@ Same `items` and `page` envelope. For a run's output or logs, use `monitor-and-r
 dozaldevs delete-dozal "$DOZAL"
 ```
 
+## Setup bundle
+
+The `dozal-setup/` folder (`.tar.gz`) your Dozals' machines get at start. **Owner** only; last 5 kept.
+
+One command uploads and publishes (never `create-setup-bundle-upload` by hand):
+
+```sh
+dozaldevs push-setup-bundle setup.tar.gz --commit "$COMMIT"
+```
+
+Only if the file is already uploaded and publishing is missing:
+
+```sh
+dozaldevs publish-setup-bundle --data sha256="$SHA256" --data size_bytes:="$BYTES" --data commit="$COMMIT"
+```
+
 ## Saved setups
 
-`save-org-snapshot` stores the organization's employees, departments, handoffs, rules and knowledge under a `label` as the next version. Needs **Admin**.
+`save-org-snapshot` versions employees, departments, handoffs, rules and knowledge under a `label`. **Admin**.
 
 ```sh
 dozaldevs save-org-snapshot --data label="$LABEL"
@@ -161,5 +174,5 @@ dozaldevs apply-latest-org-snapshot --data label="$LABEL"
 dozaldevs get-org-snapshot-apply "$APPLY"
 ```
 
-Also `get-org-snapshot`, `delete-org-snapshot`, `apply-org-snapshot` (by id). Applying cancels every open run and deletes employees not in the saved setup: preview first, then confirm the deletes with the human. It answers `202` with an `apply_id`; poll `get-org-snapshot-apply` until `status` isn't `running`. Outcomes, errors, warm-up, kept employees, pending rules: `references/org-snapshots.md`. Org access and agent boxes: `references/agent-boxes.md`.
+Also `get-org-snapshot`, `delete-org-snapshot`, `apply-org-snapshot` (by id). Applying cancels every open run and deletes employees not in the saved setup: preview first, then confirm the deletes with the human. Poll `get-org-snapshot-apply` while `status` is `running`. Outcomes, errors: `references/org-snapshots.md`. Org access and agent boxes: `references/agent-boxes.md`.
 

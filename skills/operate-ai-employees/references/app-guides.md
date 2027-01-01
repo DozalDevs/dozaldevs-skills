@@ -15,7 +15,7 @@ One guide per app your AI can act in directly, with every action, what it does a
 - [Google Sheets](apps/googlesheets.md): 10 actions
 - [Google Slides](apps/googleslides.md): 2 actions
 - [Google Tasks](apps/googletasks.md): 7 actions
-- [Hostfully](apps/hostfully.md): 17 actions
+- [Hostfully](apps/hostfully.md): 19 actions
 - [insideairbnb](apps/insideairbnb.md): 4 actions
 - [Jira](apps/jira.md): 22 actions
 - [job_boards](apps/job_boards.md): 2 actions

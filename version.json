@@ -1,9 +1,14 @@
 {
-  "skills_version": "2026.12.26-ce0045b",
-  "cli_version": "0.6.11",
-  "source_commit": "ce0045b4053b733fecf0d75834a810780f3f0211",
-  "content_hash": "d967a529ad81215cec902eaf77d517c82f31e120b964ee71863f2c43ef1f0b81",
+  "skills_version": "2027.01.01-12f8051",
+  "cli_version": "0.7.0",
+  "source_commit": "12f8051f77a7c2489347837e25b8db26dc0fcf20",
+  "content_hash": "475dd901a464a50d73720f834ef4dedfd90ef2f1c112bfbab89a79be9322fea6",
   "history": [
+    {
+      "version": "2027.01.01-12f8051",
+      "date": "2027-01-01",
+      "changes": "Updated: operate-ai-employees, manage-ai-employees."
+    },
     {
       "version": "2026.12.26-ce0045b",
       "date": "2026-12-26",
